@@ -97,4 +97,13 @@
 - [x] Highlight new words in phrases (bold + color)
 - [x] Add pronunciation guides (phonetic for Brazilian learners)
 - [x] Test hover/click interactions for definitions
-- [ ] Generate full dictionary with OpenAI API (future session)
+- [ ] Generate full dictionary with Anthropic API (future session)
+
+## Dictionary Generation (Current Session)
+- [x] Create optimized batch dictionary generation script (20 words per API call)
+- [x] Implement retry logic and rate limit handling
+- [x] Test with new Anthropic API key
+- [x] Generate complete dictionary for all 4,070 words
+- [x] Integrate dictionary data into UI tooltips
+- [x] Replace placeholder definitions with real data
+- [x] Test word highlighting and tooltips with real definitions

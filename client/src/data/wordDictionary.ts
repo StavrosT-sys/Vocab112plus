@@ -2,62 +2,83 @@
  * Word Dictionary
  * 
  * This file contains word definitions, Portuguese translations, and pronunciation guides.
- * Currently using placeholder data - will be replaced with full dictionary from OpenAI API.
+ * Loaded from the complete dictionary generated with Anthropic API.
  */
 
 export interface WordEntry {
   word: string;
-  definition_en: string;
-  definition_pt: string;
+  definition: string;
+  translation: string;
+  ipa: string;
   pronunciation: string;
-  part_of_speech?: string;
 }
 
-// Placeholder function to get word info
-// TODO: Replace with full dictionary data from OpenAI API generation
+// Dictionary data - loaded lazily
+let dictionaryData: Record<string, WordEntry> | null = null;
+let loadingPromise: Promise<void> | null = null;
+
+// Load dictionary from JSON file
+async function loadDictionary(): Promise<void> {
+  if (dictionaryData) return;
+  
+  if (loadingPromise) {
+    await loadingPromise;
+    return;
+  }
+  
+  loadingPromise = (async () => {
+    try {
+      const response = await fetch('/word_dictionary.json');
+      if (!response.ok) {
+        throw new Error('Failed to load dictionary');
+      }
+      dictionaryData = await response.json();
+      console.log('✅ Dictionary loaded:', Object.keys(dictionaryData!).length, 'words');
+    } catch (error) {
+      console.error('❌ Failed to load dictionary:', error);
+      dictionaryData = {};
+    }
+  })();
+  
+  await loadingPromise;
+}
+
+// Get word info from dictionary
 export function getWordInfo(word: string): WordEntry {
   const normalized = word.toLowerCase().trim();
   
-  // Return placeholder data
+  // If dictionary is loaded, return real data
+  if (dictionaryData && dictionaryData[normalized]) {
+    const entry = dictionaryData[normalized];
+    return {
+      word: normalized,
+      definition: entry.definition,
+      translation: entry.translation,
+      ipa: entry.ipa,
+      pronunciation: entry.pronunciation
+    };
+  }
+  
+  // Return placeholder while loading
   return {
     word: normalized,
-    definition_en: `Definition for "${normalized}" (to be added)`,
-    definition_pt: `Definição para "${normalized}" (a ser adicionada)`,
-    pronunciation: getPronunciation(normalized),
-    part_of_speech: "word"
+    definition: `Definition for "${normalized}" (loading...)`,
+    translation: `Definição para "${normalized}" (carregando...)`,
+    ipa: '',
+    pronunciation: normalized
   };
 }
 
-// Simple pronunciation guide for Brazilian learners
-function getPronunciation(word: string): string {
-  // Basic phonetic approximation
-  // This is a simplified version - real pronunciation will come from dictionary
-  const word_lower = word.toLowerCase();
-  
-  // Common patterns for Brazilian learners
-  const patterns: Record<string, string> = {
-    'the': 'dhi',
-    'a': 'êi',
-    'an': 'ân',
-    'is': 'iz',
-    'are': 'ar',
-    'am': 'âm',
-    'have': 'hév',
-    'has': 'héz',
-    'do': 'du',
-    'does': 'dâz',
-    'can': 'kén',
-    'will': 'uíl',
-    'would': 'uúd',
-    'should': 'chúd',
-    'could': 'kúd',
-  };
-  
-  return patterns[word_lower] || word_lower;
-}
-
+// Check if word has definition
 export function hasDefinition(word: string): boolean {
-  // For now, return true for all words
-  // Later, check if word exists in full dictionary
-  return true;
+  const normalized = word.toLowerCase().trim();
+  return dictionaryData ? normalized in dictionaryData : false;
 }
+
+// Initialize dictionary loading
+export function initDictionary(): Promise<void> {
+  return loadDictionary();
+}
+
+// Preload dictionary on module import
+loadDictionary();

@@ -56,21 +56,24 @@ export function WordTooltip({ word, children }: WordTooltipProps) {
               <span className="font-mono">/{wordInfo.pronunciation}/</span>
             </div>
 
+            {/* Pronunciation guide */}
+            {wordInfo.ipa && (
+              <div className="text-sm text-muted-foreground">
+                <span className="font-semibold">IPA:</span>{" "}
+                <span className="font-mono">{wordInfo.ipa}</span>
+              </div>
+            )}
+
             {/* English definition */}
             <div className="text-sm">
               <span className="font-semibold">English:</span>{" "}
-              <span className="text-foreground/90">{wordInfo.definition_en}</span>
+              <span className="text-foreground/90">{wordInfo.definition}</span>
             </div>
 
             {/* Portuguese translation */}
             <div className="text-sm">
               <span className="font-semibold">Português:</span>{" "}
-              <span className="text-foreground/90">{wordInfo.definition_pt}</span>
-            </div>
-
-            {/* Note about placeholder data */}
-            <div className="text-xs text-muted-foreground italic pt-1 border-t">
-              💡 Definições completas em breve
+              <span className="text-foreground/90">{wordInfo.translation}</span>
             </div>
           </div>
         </TooltipContent>
