@@ -8,6 +8,7 @@ import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
 import { ArrowLeft, ArrowRight, CheckCircle2, BookOpen, Trophy } from 'lucide-react';
 import { toast } from 'sonner';
+import { celebrateLessonComplete } from '@/lib/celebrations';
 import { cn } from '@/lib/utils';
 
 export default function LessonView() {
@@ -27,8 +28,10 @@ export default function LessonView() {
 
     completeLesson(lesson.day, lesson.new_words_count);
     setShowCelebration(true);
-    toast.success('Lesson completed! 🎉', {
-      description: `You learned ${lesson.new_words_count} new words!`,
+    celebrateLessonComplete();
+    toast.success('Parabéns! Lição completada! 🎉', {
+      description: `Você aprendeu ${lesson.new_words_count} novas palavras!`,
+      duration: 4000,
     });
 
     setTimeout(() => {

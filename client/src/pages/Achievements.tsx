@@ -10,6 +10,8 @@ import { generateAchievementShareText } from '@/lib/shareUtils';
 import ShareButton from '@/components/ShareButton';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
+import { celebrateAchievement } from '@/lib/celebrations';
+import { useEffect, useRef } from 'react';
 
 interface Achievement {
   id: string;
@@ -23,6 +25,7 @@ interface Achievement {
 
 export default function Achievements() {
   const { progress } = useProgress();
+  const previousUnlockedCount = useRef(0);
 
   const achievements = useMemo<Achievement[]>(() => {
     const { completedLessons, totalWordsLearned, streak } = progress;
@@ -214,6 +217,14 @@ export default function Achievements() {
 
   const unlockedCount = achievements.filter(a => a.unlocked).length;
   const totalCount = achievements.length;
+
+  useEffect(() => {
+    // Celebrate when new achievement is unlocked
+    if (unlockedCount > previousUnlockedCount.current && previousUnlockedCount.current > 0) {
+      celebrateAchievement();
+    }
+    previousUnlockedCount.current = unlockedCount;
+  }, [unlockedCount]);
 
   return (
     <div className="p-8 space-y-8">
