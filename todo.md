@@ -85,3 +85,8 @@
 - [x] Ensure every word in every phrase is tracked
 - [x] Verify cumulative word counts increase monotonically
 - [x] Update dashboard with corrected lesson data
+
+## Word Ordering Improvement
+- [x] Reorder new words to match order of first appearance in phrases
+- [x] Update lesson data with correct word ordering
+- [x] Verify word order makes sense for learning
