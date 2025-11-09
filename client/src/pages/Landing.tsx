@@ -29,7 +29,7 @@ export default function Landing() {
             </h2>
 
             <p className="text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto">
-              Aprenda 4.025 palavras essenciais através de 112 lições progressivas.
+              Aprenda 4.070 palavras essenciais através de 112 lições progressivas.
               Do básico à fluência em apenas 16 semanas.
             </p>
 
@@ -55,7 +55,7 @@ export default function Landing() {
                 <div className="text-sm text-muted-foreground">Lições</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl lg:text-4xl font-bold text-primary">4,025</div>
+                <div className="text-3xl lg:text-4xl font-bold text-primary">4,070</div>
                 <div className="text-sm text-muted-foreground">Palavras</div>
               </div>
               <div className="text-center">

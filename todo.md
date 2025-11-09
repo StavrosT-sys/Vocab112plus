@@ -79,3 +79,9 @@
 
 ## Sharing Improvements
 - [x] Update share URLs to use vocab112.com instead of manus subdomain
+
+## Critical Bug Fix
+- [x] Regenerate all 112 lessons with accurate word counting
+- [x] Ensure every word in every phrase is tracked
+- [x] Verify cumulative word counts increase monotonically
+- [x] Update dashboard with corrected lesson data
