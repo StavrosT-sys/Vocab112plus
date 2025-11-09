@@ -1,5 +1,7 @@
 import { useMemo } from 'react';
 import { generateProgressReport, generateCertificate, downloadAsTextFile, printContent } from '@/lib/exportUtils';
+import { generateProgressShareText } from '@/lib/shareUtils';
+import ShareButton from '@/components/ShareButton';
 import { useLessons } from '@/hooks/useLessons';
 import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -71,6 +73,15 @@ export default function Progress() {
           </p>
         </div>
         <div className="flex gap-2">
+          <ShareButton
+            title="Vocab112 - Meu Progresso"
+            text={generateProgressShareText({
+              completedLessons: progress.completedLessons.length,
+              totalWordsLearned: progress.totalWordsLearned,
+              streak: progress.streak,
+            })}
+            variant="outline"
+          />
           <Button
             variant="outline"
             onClick={() => {

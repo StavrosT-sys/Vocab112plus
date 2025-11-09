@@ -3,7 +3,9 @@ import { useLessons } from '@/hooks/useLessons';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Link } from 'wouter';
-import { ArrowRight, BookOpen, Trophy, Flame, Target, Brain } from 'lucide-react';
+import { ArrowRight, BookOpen, Trophy, Flame, Target, Brain, Share2 } from 'lucide-react';
+import { generateProgressShareText } from '@/lib/shareUtils';
+import ShareButton from '@/components/ShareButton';
 import { Skeleton } from '@/components/ui/skeleton';
 
 export default function Dashboard() {
@@ -30,13 +32,26 @@ export default function Dashboard() {
   return (
     <div className="p-8 space-y-8">
       {/* Header */}
-      <div>
-        <h1 className="text-4xl font-bold text-foreground mb-2">
-          Bem-vindo de volta! 👋
-        </h1>
-        <p className="text-lg text-muted-foreground">
-          Pronto para continuar sua jornada de aprendizado?
-        </p>
+      <div className="flex items-start justify-between">
+        <div>
+          <h1 className="text-4xl font-bold text-foreground mb-2">
+            Bem-vindo de volta! 👋
+          </h1>
+          <p className="text-lg text-muted-foreground">
+            Pronto para continuar sua jornada de aprendizado?
+          </p>
+        </div>
+        {progress.completedLessons.length > 0 && (
+          <ShareButton
+            title="Vocab112 - Meu Progresso"
+            text={generateProgressShareText({
+              completedLessons: progress.completedLessons.length,
+              totalWordsLearned: progress.totalWordsLearned,
+              streak: progress.streak,
+            })}
+            variant="outline"
+          />
+        )}
       </div>
 
       {/* Stats Cards */}

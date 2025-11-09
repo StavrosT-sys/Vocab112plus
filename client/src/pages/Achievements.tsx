@@ -3,9 +3,11 @@ import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
-import { Trophy, Star, Zap, Target, Award, Flame, Download } from 'lucide-react';
+import { Trophy, Star, Zap, Target, Award, Flame, Download, Share2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { generateCertificate, downloadAsTextFile } from '@/lib/exportUtils';
+import { generateAchievementShareText } from '@/lib/shareUtils';
+import ShareButton from '@/components/ShareButton';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 
@@ -305,10 +307,19 @@ export default function Achievements() {
                           {achievement.description}
                         </p>
                         {achievement.unlocked ? (
-                          <Badge variant="secondary" className="text-xs">
-                            <Zap className="w-3 h-3 mr-1" />
-                            Unlocked!
-                          </Badge>
+                          <div className="flex items-center gap-2">
+                            <Badge variant="secondary" className="text-xs">
+                              <Zap className="w-3 h-3 mr-1" />
+                              Desbloqueado!
+                            </Badge>
+                            <ShareButton
+                              title="Vocab112 - Conquista Desbloqueada!"
+                              text={generateAchievementShareText(achievement)}
+                              variant="ghost"
+                              size="icon"
+                              showLabel={false}
+                            />
+                          </div>
                         ) : (
                           <Badge variant="outline" className="text-xs">
                             {achievement.category === 'lessons' && `${progress.completedLessons.length}/${achievement.requirement}`}
