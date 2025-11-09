@@ -76,3 +76,6 @@
 
 ## Bug Fixes
 - [x] Fix routing issue preventing app from loading
+
+## Sharing Improvements
+- [x] Update share URLs to use vocab112.com instead of manus subdomain

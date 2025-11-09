@@ -4,23 +4,29 @@ interface ShareData {
   url?: string;
 }
 
+// Use custom domain for sharing
+const getShareUrl = () => {
+  // Always use vocab112.com for sharing, even if accessed via manus subdomain
+  return 'https://vocab112.com';
+};
+
 export const shareToTwitter = (data: ShareData) => {
-  const text = encodeURIComponent(`${data.text}\n\n${data.url || window.location.origin}`);
+  const text = encodeURIComponent(`${data.text}\n\n${data.url || getShareUrl()}`);
   window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank', 'width=550,height=420');
 };
 
 export const shareToFacebook = (url?: string) => {
-  const shareUrl = encodeURIComponent(url || window.location.origin);
+  const shareUrl = encodeURIComponent(url || getShareUrl());
   window.open(`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`, '_blank', 'width=550,height=420');
 };
 
 export const shareToWhatsApp = (data: ShareData) => {
-  const text = encodeURIComponent(`${data.text}\n\n${data.url || window.location.origin}`);
+  const text = encodeURIComponent(`${data.text}\n\n${data.url || getShareUrl()}`);
   window.open(`https://wa.me/?text=${text}`, '_blank');
 };
 
 export const shareToLinkedIn = (url?: string) => {
-  const shareUrl = encodeURIComponent(url || window.location.origin);
+  const shareUrl = encodeURIComponent(url || getShareUrl());
   window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`, '_blank', 'width=550,height=420');
 };
 
@@ -86,7 +92,7 @@ export const nativeShare = async (data: ShareData): Promise<boolean> => {
       await navigator.share({
         title: data.title,
         text: data.text,
-        url: data.url || window.location.origin,
+        url: data.url || getShareUrl(),
       });
       return true;
     } catch (err) {
