@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useEffect, useRef } from 'react';
 import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -11,7 +11,6 @@ import ShareButton from '@/components/ShareButton';
 import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 import { celebrateAchievement } from '@/lib/celebrations';
-import { useEffect, useRef } from 'react';
 
 interface Achievement {
   id: string;
