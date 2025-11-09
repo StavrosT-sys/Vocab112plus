@@ -73,3 +73,6 @@
 - [x] Add confetti effect
 - [x] Add progress bar animations
 - [x] Add achievement unlock animations
+
+## Bug Fixes
+- [x] Fix routing issue preventing app from loading

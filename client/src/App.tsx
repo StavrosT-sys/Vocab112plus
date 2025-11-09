@@ -1,7 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch, useRoute } from "wouter";
+import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Dashboard from "./pages/Dashboard";
@@ -15,28 +15,67 @@ import Landing from "./pages/Landing";
 import DashboardLayout from "./components/DashboardLayout";
 
 function Router() {
-  const [isLanding] = useRoute("/");
-  
-  // Landing page without layout
-  if (isLanding) {
-    return <Landing />;
-  }
-  
-  // All other routes with dashboard layout
   return (
-    <DashboardLayout>
-      <Switch>
-        <Route path="/dashboard" component={Dashboard} />
-        <Route path="/lessons" component={Lessons} />
-        <Route path="/lesson/:day" component={LessonView} />
-        <Route path="/vocabulary" component={Vocabulary} />
-        <Route path="/quiz" component={Quiz} />
-        <Route path="/progress" component={Progress} />
-        <Route path="/achievements" component={Achievements} />
-        <Route path="/404" component={NotFound} />
-        <Route component={NotFound} />
-      </Switch>
-    </DashboardLayout>
+    <Switch>
+      {/* Landing page without layout */}
+      <Route path="/">
+        <Landing />
+      </Route>
+      
+      {/* Dashboard routes with layout */}
+      <Route path="/dashboard">
+        <DashboardLayout>
+          <Dashboard />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/lessons">
+        <DashboardLayout>
+          <Lessons />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/lesson/:day">
+        {(params) => (
+          <DashboardLayout>
+            <LessonView />
+          </DashboardLayout>
+        )}
+      </Route>
+      
+      <Route path="/vocabulary">
+        <DashboardLayout>
+          <Vocabulary />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/quiz">
+        <DashboardLayout>
+          <Quiz />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/progress">
+        <DashboardLayout>
+          <Progress />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/achievements">
+        <DashboardLayout>
+          <Achievements />
+        </DashboardLayout>
+      </Route>
+      
+      <Route path="/404">
+        <NotFound />
+      </Route>
+      
+      {/* Fallback */}
+      <Route>
+        <NotFound />
+      </Route>
+    </Switch>
   );
 }
 
