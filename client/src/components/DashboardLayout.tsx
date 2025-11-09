@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import { Link, useLocation } from 'wouter';
-import { BookOpen, Home, Award, BarChart3, BookMarked } from 'lucide-react';
+import { BookOpen, Home, Award, BarChart3, BookMarked, Brain } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useProgress } from '@/hooks/useProgress';
 
@@ -12,6 +12,7 @@ const navigation = [
   { name: 'Dashboard', href: '/', icon: Home },
   { name: 'Lessons', href: '/lessons', icon: BookOpen },
   { name: 'Vocabulary', href: '/vocabulary', icon: BookMarked },
+  { name: 'Quiz', href: '/quiz', icon: Brain },
   { name: 'Progress', href: '/progress', icon: BarChart3 },
   { name: 'Achievements', href: '/achievements', icon: Award },
 ];
@@ -27,8 +28,8 @@ export default function DashboardLayout({ children }: DashboardLayoutProps) {
         <div className="flex flex-col h-full">
           {/* Logo/Header */}
           <div className="p-6 border-b border-border">
-            <h1 className="text-2xl font-bold text-primary">ESL Course</h1>
-            <p className="text-sm text-muted-foreground mt-1">112-Day Journey</p>
+            <h1 className="text-2xl font-bold text-primary">Vocab112</h1>
+            <p className="text-sm text-muted-foreground mt-1">112 dias para a fluência</p>
           </div>
 
           {/* Progress Summary */}

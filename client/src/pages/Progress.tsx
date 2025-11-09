@@ -1,10 +1,13 @@
 import { useMemo } from 'react';
+import { generateProgressReport, generateCertificate, downloadAsTextFile, printContent } from '@/lib/exportUtils';
 import { useLessons } from '@/hooks/useLessons';
 import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
-import { TrendingUp, Calendar, Award, Target } from 'lucide-react';
+import { TrendingUp, Calendar, Award, Target, Download, Printer } from 'lucide-react';
+import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 
 export default function Progress() {
@@ -58,13 +61,38 @@ export default function Progress() {
   return (
     <div className="p-8 space-y-8">
       {/* Header */}
-      <div>
-        <h1 className="text-4xl font-bold text-foreground mb-2">
-          Your Progress
-        </h1>
-        <p className="text-lg text-muted-foreground">
-          Track your learning journey and achievements
-        </p>
+      <div className="flex items-start justify-between">
+        <div>
+          <h1 className="text-4xl font-bold text-foreground mb-2">
+            Seu Progresso
+          </h1>
+          <p className="text-lg text-muted-foreground">
+            Acompanhe sua jornada de aprendizado
+          </p>
+        </div>
+        <div className="flex gap-2">
+          <Button
+            variant="outline"
+            onClick={() => {
+              const report = generateProgressReport(progress, lessons);
+              downloadAsTextFile(report, `vocab112-relatorio-${new Date().toISOString().split('T')[0]}.txt`);
+              toast.success('Relatório baixado!');
+            }}
+          >
+            <Download className="w-4 h-4 mr-2" />
+            Baixar Relatório
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() => {
+              const report = generateProgressReport(progress, lessons);
+              printContent(report);
+            }}
+          >
+            <Printer className="w-4 h-4 mr-2" />
+            Imprimir
+          </Button>
+        </div>
       </div>
 
       {/* Overview Stats */}

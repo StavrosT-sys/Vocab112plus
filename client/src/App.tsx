@@ -10,6 +10,7 @@ import LessonView from "./pages/LessonView";
 import Vocabulary from "./pages/Vocabulary";
 import Progress from "./pages/Progress";
 import Achievements from "./pages/Achievements";
+import Quiz from "./pages/Quiz";
 import DashboardLayout from "./components/DashboardLayout";
 
 function Router() {
@@ -20,6 +21,7 @@ function Router() {
         <Route path="/lessons" component={Lessons} />
         <Route path="/lesson/:day" component={LessonView} />
         <Route path="/vocabulary" component={Vocabulary} />
+        <Route path="/quiz" component={Quiz} />
         <Route path="/progress" component={Progress} />
         <Route path="/achievements" component={Achievements} />
         <Route path="/404" component={NotFound} />

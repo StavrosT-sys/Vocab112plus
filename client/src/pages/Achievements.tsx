@@ -3,7 +3,10 @@ import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
-import { Trophy, Star, Zap, Target, Award, Flame } from 'lucide-react';
+import { Trophy, Star, Zap, Target, Award, Flame, Download } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { generateCertificate, downloadAsTextFile } from '@/lib/exportUtils';
+import { toast } from 'sonner';
 import { cn } from '@/lib/utils';
 
 interface Achievement {
@@ -213,13 +216,27 @@ export default function Achievements() {
   return (
     <div className="p-8 space-y-8">
       {/* Header */}
-      <div>
-        <h1 className="text-4xl font-bold text-foreground mb-2">
-          Achievements
-        </h1>
-        <p className="text-lg text-muted-foreground">
-          Track your accomplishments and unlock badges
-        </p>
+      <div className="flex items-start justify-between">
+        <div>
+          <h1 className="text-4xl font-bold text-foreground mb-2">
+            Conquistas
+          </h1>
+          <p className="text-lg text-muted-foreground">
+            Acompanhe suas realizações e desbloqueie badges
+          </p>
+        </div>
+        {progress.completedLessons.length >= 112 && (
+          <Button
+            onClick={() => {
+              const certificate = generateCertificate(progress);
+              downloadAsTextFile(certificate, `vocab112-certificado-${new Date().toISOString().split('T')[0]}.txt`);
+              toast.success('Certificado baixado! 🎓');
+            }}
+          >
+            <Download className="w-4 h-4 mr-2" />
+            Baixar Certificado
+          </Button>
+        )}
       </div>
 
       {/* Overview */}

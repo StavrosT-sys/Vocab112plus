@@ -3,7 +3,7 @@ import { useLessons } from '@/hooks/useLessons';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Link } from 'wouter';
-import { ArrowRight, BookOpen, Trophy, Flame, Target } from 'lucide-react';
+import { ArrowRight, BookOpen, Trophy, Flame, Target, Brain } from 'lucide-react';
 import { Skeleton } from '@/components/ui/skeleton';
 
 export default function Dashboard() {
@@ -32,10 +32,10 @@ export default function Dashboard() {
       {/* Header */}
       <div>
         <h1 className="text-4xl font-bold text-foreground mb-2">
-          Welcome back! 👋
+          Bem-vindo de volta! 👋
         </h1>
         <p className="text-lg text-muted-foreground">
-          Ready to continue your English learning journey?
+          Pronto para continuar sua jornada de aprendizado?
         </p>
       </div>
 
@@ -114,9 +114,9 @@ export default function Dashboard() {
       {currentLesson && (
         <Card className="border-2 border-primary">
           <CardHeader>
-            <CardTitle className="text-xl">Continue Learning</CardTitle>
+            <CardTitle>Continue Aprendendo</CardTitle>
             <CardDescription>
-              Pick up where you left off
+              Continue de onde parou
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
@@ -146,16 +146,30 @@ export default function Dashboard() {
       )}
 
       {/* Quick Links */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <Card className="hover:border-primary transition-colors cursor-pointer">
           <Link href="/lessons">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BookOpen className="w-5 h-5" />
-                Browse All Lessons
+                Todas as Lições
               </CardTitle>
               <CardDescription>
-                View all 112 lessons organized by week
+                112 lições organizadas por semana
+              </CardDescription>
+            </CardHeader>
+          </Link>
+        </Card>
+
+        <Card className="hover:border-primary transition-colors cursor-pointer">
+          <Link href="/quiz">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Brain className="w-5 h-5" />
+                Testar Vocabulário
+              </CardTitle>
+              <CardDescription>
+                Quiz e flashcards interativos
               </CardDescription>
             </CardHeader>
           </Link>
@@ -166,10 +180,10 @@ export default function Dashboard() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Trophy className="w-5 h-5" />
-                Review Vocabulary
+                Revisar Palavras
               </CardTitle>
               <CardDescription>
-                Practice and test your learned words
+                Banco de vocabulário completo
               </CardDescription>
             </CardHeader>
           </Link>
