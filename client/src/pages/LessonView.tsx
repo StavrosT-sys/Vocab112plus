@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { useRoute, useLocation } from 'wouter';
 import { useLessons } from '@/hooks/useLessons';
 import { useProgress } from '@/hooks/useProgress';
+import { highlightPhrase } from '@/lib/phraseHighlighter';
+import { WordTooltip } from '@/components/WordTooltip';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -175,13 +177,14 @@ export default function LessonView() {
             <CardContent>
               <div className="flex flex-wrap gap-2">
                 {lesson.new_words.map((word, index) => (
-                  <Badge
-                    key={index}
-                    variant="outline"
-                    className="text-sm px-3 py-1.5 bg-accent/10 hover:bg-accent/20 transition-colors"
-                  >
-                    {index + 1}. {word}
-                  </Badge>
+                  <WordTooltip key={index} word={word}>
+                    <Badge
+                      variant="outline"
+                      className="text-sm px-3 py-1.5 bg-accent/10 hover:bg-accent/20 transition-colors cursor-help"
+                    >
+                      {index + 1}. {word}
+                    </Badge>
+                  </WordTooltip>
                 ))}
               </div>
             </CardContent>
@@ -210,7 +213,7 @@ export default function LessonView() {
                     {index + 1}
                   </div>
                   <div className="flex-1 text-base text-foreground leading-relaxed pt-0.5">
-                    {phrase}
+                    {highlightPhrase(phrase, lesson.new_words)}
                   </div>
                 </div>
               ))}

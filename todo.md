@@ -90,3 +90,11 @@
 - [x] Reorder new words to match order of first appearance in phrases
 - [x] Update lesson data with correct word ordering
 - [x] Verify word order makes sense for learning
+
+## Learning Enhancements
+- [ ] Add word definitions (English + Portuguese translations) - PENDING API KEY
+- [x] Create interactive tooltips for word definitions
+- [x] Highlight new words in phrases (bold + color)
+- [x] Add pronunciation guides (phonetic for Brazilian learners)
+- [x] Test hover/click interactions for definitions
+- [ ] Generate full dictionary with OpenAI API (future session)
