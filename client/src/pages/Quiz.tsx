@@ -38,11 +38,14 @@ export default function Quiz() {
     const words: QuizQuestion[] = [];
     
     lessons.forEach(lesson => {
-      if (lesson.day <= progress.currentDay && lesson.new_words.length > 0) {
+      // For Oxford 3000 structure, show all lessons (no day restriction)
+      const shouldInclude = lesson.day ? lesson.day <= progress.currentDay : true;
+      
+      if (shouldInclude && lesson.new_words.length > 0) {
         lesson.new_words.forEach(word => {
           words.push({
             word,
-            day: lesson.day,
+            day: lesson.day || lesson.id,
             lesson: lesson.title,
           });
         });

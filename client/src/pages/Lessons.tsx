@@ -29,13 +29,22 @@ export default function Lessons() {
     );
   }
 
-  // Group lessons by week
-  const weekGroups = lessons.reduce((acc, lesson) => {
-    const week = lesson.week;
-    if (!acc[week]) acc[week] = [];
-    acc[week].push(lesson);
+  // Group lessons by CEFR level
+  const levelGroups = lessons.reduce((acc, lesson) => {
+    const level = lesson.level || 'A1';
+    if (!acc[level]) acc[level] = [];
+    acc[level].push(lesson);
     return acc;
-  }, {} as Record<number, typeof lessons>);
+  }, {} as Record<string, typeof lessons>);
+
+  // CEFR level order
+  const levelOrder = ['A1', 'A2', 'B1', 'B2'];
+  const levelNames = {
+    A1: 'Beginner',
+    A2: 'Elementary',
+    B1: 'Intermediate',
+    B2: 'Upper Intermediate'
+  };
 
   return (
     <div className="p-8 space-y-8">
@@ -45,61 +54,53 @@ export default function Lessons() {
           All Lessons
         </h1>
         <p className="text-lg text-muted-foreground">
-          112 days of structured English learning
+          102 lessons organized by CEFR levels (A1 to B2)
         </p>
       </div>
 
-      {/* Weeks */}
-      {Object.entries(weekGroups).map(([week, weekLessons]) => {
-        const weekNum = parseInt(week);
-        const completedInWeek = weekLessons.filter(l => isLessonCompleted(l.day)).length;
-        const isCurrentWeek = Math.ceil(progress.currentDay / 7) === weekNum;
+      {/* CEFR Levels */}
+      {levelOrder.map(level => {
+        const levelLessons = levelGroups[level] || [];
+        if (levelLessons.length === 0) return null;
+        
+        const completedInLevel = levelLessons.filter(l => isLessonCompleted(l.id)).length;
 
         return (
-          <div key={week} className="space-y-4">
-            {/* Week Header */}
+          <div key={level} className="space-y-4">
+            {/* Level Header */}
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="text-2xl font-bold text-foreground flex items-center gap-3">
-                  Week {week}
-                  {isCurrentWeek && (
-                    <Badge variant="default" className="text-xs">
-                      Current Week
-                    </Badge>
-                  )}
+                  {level} - {levelNames[level as keyof typeof levelNames]}
                 </h2>
                 <p className="text-sm text-muted-foreground mt-1">
-                  {completedInWeek} of {weekLessons.length} lessons completed
+                  {completedInLevel} of {levelLessons.length} lessons completed
                 </p>
               </div>
-              <div className="text-sm text-muted-foreground">
-                Days {weekLessons[0].day}-{weekLessons[weekLessons.length - 1].day}
-              </div>
+              <Badge variant="outline" className="text-sm">
+                {levelLessons.length} lessons
+              </Badge>
             </div>
 
             {/* Lesson Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-              {weekLessons.map(lesson => {
-                const completed = isLessonCompleted(lesson.day);
-                const isCurrent = lesson.day === progress.currentDay;
-                const isLocked = lesson.day > progress.currentDay;
+              {levelLessons.map(lesson => {
+                const completed = isLessonCompleted(lesson.id);
                 const isReview = lesson.new_words_count === 0;
 
                 return (
-                  <Link key={lesson.day} href={isLocked ? '#' : `/lesson/${lesson.day}`}>
+                  <Link key={lesson.id} href={`/lesson/${lesson.id}`}>
                     <Card
                       className={cn(
                         'transition-all hover:shadow-lg cursor-pointer h-full',
-                        isCurrent && 'border-2 border-primary',
-                        completed && 'bg-muted/30',
-                        isLocked && 'opacity-50 cursor-not-allowed'
+                        completed && 'bg-muted/30'
                       )}
                     >
                       <CardHeader className="pb-3">
                         <div className="flex items-start justify-between gap-2">
                           <div className="flex-1">
                             <CardTitle className="text-sm font-semibold text-muted-foreground mb-1">
-                              Day {lesson.day}
+                              Lesson {lesson.id}
                             </CardTitle>
                             <CardDescription className="text-base font-semibold text-foreground line-clamp-2">
                               {lesson.title}
@@ -108,8 +109,6 @@ export default function Lessons() {
                           <div>
                             {completed ? (
                               <CheckCircle2 className="w-5 h-5 text-secondary" />
-                            ) : isLocked ? (
-                              <Lock className="w-5 h-5 text-muted-foreground" />
                             ) : (
                               <Circle className="w-5 h-5 text-muted-foreground" />
                             )}
@@ -133,9 +132,7 @@ export default function Lessons() {
                             <span>{lesson.phrases.length} phrases</span>
                           </div>
                         )}
-                        {isCurrent && (
-                          <Badge className="text-xs">Continue Here</Badge>
-                        )}
+
                       </CardContent>
                     </Card>
                   </Link>

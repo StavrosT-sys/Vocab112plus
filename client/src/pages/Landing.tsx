@@ -17,7 +17,7 @@ export default function Landing() {
                 Vocab112
               </h1>
               <p className="text-xl lg:text-2xl text-muted-foreground mt-2 font-medium">
-                112 dias para a fluência em inglês
+                Aprenda com o Oxford 3000
               </p>
             </div>
 
@@ -29,8 +29,8 @@ export default function Landing() {
             </h2>
 
             <p className="text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto">
-              Aprenda 4.070 palavras essenciais através de 112 lições progressivas.
-              Do básico à fluência em apenas 16 semanas.
+              Aprenda 3.000 palavras essenciais do Oxford através de 102 lições organizadas por níveis CEFR.
+              Do iniciante (A1) ao avançado (B2).
             </p>
 
             {/* CTA Buttons */}
@@ -51,16 +51,16 @@ export default function Landing() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 max-w-2xl mx-auto pt-8">
               <div className="text-center">
-                <div className="text-3xl lg:text-4xl font-bold text-primary">112</div>
+                <div className="text-3xl lg:text-4xl font-bold text-primary">102</div>
                 <div className="text-sm text-muted-foreground">Lições</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl lg:text-4xl font-bold text-primary">4,070</div>
+                <div className="text-3xl lg:text-4xl font-bold text-primary">3,000</div>
                 <div className="text-sm text-muted-foreground">Palavras</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl lg:text-4xl font-bold text-primary">16</div>
-                <div className="text-sm text-muted-foreground">Semanas</div>
+                <div className="text-3xl lg:text-4xl font-bold text-primary">4</div>
+                <div className="text-sm text-muted-foreground">Níveis CEFR</div>
               </div>
             </div>
           </div>
@@ -92,7 +92,7 @@ export default function Landing() {
                   Escolha sua Lição
                 </h3>
                 <p className="text-muted-foreground">
-                  112 lições organizadas por semana, cada uma focada em tópicos gramaticais específicos.
+                  102 lições organizadas por níveis CEFR (A1, A2, B1, B2), do iniciante ao avançado.
                 </p>
               </CardContent>
             </Card>

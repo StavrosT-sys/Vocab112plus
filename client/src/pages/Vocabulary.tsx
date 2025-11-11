@@ -19,12 +19,16 @@ export default function Vocabulary() {
     const words: Array<{ word: string; day: number; week: number; lesson: string }> = [];
     
     lessons.forEach(lesson => {
-      if (lesson.day <= progress.currentDay && lesson.new_words.length > 0) {
+      // For Oxford 3000 structure, show all lessons (no day restriction)
+      // For legacy structure, check day
+      const shouldInclude = lesson.day ? lesson.day <= progress.currentDay : true;
+      
+      if (shouldInclude && lesson.new_words.length > 0) {
         lesson.new_words.forEach(word => {
           words.push({
             word,
-            day: lesson.day,
-            week: lesson.week,
+            day: lesson.day || lesson.id,
+            week: lesson.week || 0,
             lesson: lesson.title,
           });
         });

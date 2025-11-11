@@ -28,7 +28,7 @@ export default function LessonView() {
   const handleCompleteLesson = () => {
     if (!lesson || isCompleted) return;
 
-    completeLesson(lesson.day, lesson.new_words_count);
+    completeLesson(lesson.day || lesson.id, lesson.new_words_count);
     setShowCelebration(true);
     celebrateLessonComplete();
     toast.success('Parabéns! Lição completada! 🎉', {

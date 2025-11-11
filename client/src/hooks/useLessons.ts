@@ -7,13 +7,14 @@ export function useLessons() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch('/lessons.json')
+    fetch('/lessons_oxford.json')
       .then(res => {
         if (!res.ok) throw new Error('Failed to load lessons');
         return res.json();
       })
       .then(data => {
-        setLessons(data);
+        // Extract lessons array from Oxford data structure
+        setLessons(data.lessons || data);
         setLoading(false);
       })
       .catch(err => {

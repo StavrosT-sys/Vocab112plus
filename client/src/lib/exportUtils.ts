@@ -11,22 +11,31 @@ export const generateProgressReport = (progress: ProgressData, lessons: Lesson[]
   const completionRate = ((progress.completedLessons.length / 112) * 100).toFixed(1);
   const currentWeek = Math.ceil(progress.currentDay / 7);
 
-  // Calculate weekly progress
-  const weeklyStats = [];
-  for (let week = 1; week <= 16; week++) {
-    const weekLessons = lessons.filter(l => l.week === week);
-    const completed = weekLessons.filter(l => progress.completedLessons.includes(l.day));
-    const totalWords = weekLessons.reduce((sum, l) => sum + l.new_words_count, 0);
+  // Calculate progress by CEFR level (adapted for Oxford 3000)
+  const weeklyStats: Array<{
+    week: number;
+    totalLessons: number;
+    completedLessons: number;
+    totalWords: number;
+    learnedWords: number;
+  }> = [];
+  const levels = ['A1', 'A2', 'B1', 'B2'];
+  
+  levels.forEach((level, index) => {
+    const week = index + 1;
+    const levelLessons = lessons.filter(l => l.level === level);
+    const completed = levelLessons.filter(l => progress.completedLessons.includes(l.id));
+    const totalWords = levelLessons.reduce((sum, l) => sum + l.new_words_count, 0);
     const learnedWords = completed.reduce((sum, l) => sum + l.new_words_count, 0);
 
     weeklyStats.push({
       week,
-      totalLessons: weekLessons.length,
+      totalLessons: levelLessons.length,
       completedLessons: completed.length,
       totalWords,
       learnedWords,
     });
-  }
+  });
 
   const reportContent = `
 # VOCAB112 - RELATÓRIO DE PROGRESSO

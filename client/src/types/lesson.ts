@@ -1,11 +1,16 @@
 export interface Lesson {
-  day: number;
-  week: number;
+  id: number;
+  level?: string; // CEFR level: A1, A2, B1, B2
+  day?: number; // Legacy field
+  week?: number; // Legacy field
   title: string;
+  description?: string;
+  words?: string[]; // Oxford 3000 structure
   new_words: string[];
   phrases: string[];
+  word_count?: number; // Oxford 3000 structure
   new_words_count: number;
-  cumulative_count: number;
+  cumulative_count?: number;
   oxford_assigned?: number;
   oxford_used?: number;
   oxford_missing?: string[];
