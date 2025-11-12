@@ -140,3 +140,7 @@
 
 ## New Bug Fix
 - [x] Fix error button appearing on lesson pages (fixed nested button issue in WordTooltip component)
+
+
+## New Error on Progress Page
+- [x] Fix error button appearing on Progress page (added forwardRef to Button component)
