@@ -111,3 +111,7 @@
 - [ ] Spaced repetition review system
 - [ ] Progress analytics with charts
 - [ ] Printable study materials (PDF flashcards)
+
+
+## Critical Bug Fix
+- [x] Fix error button appearing on Progress/Achievements pages (fixed nested anchor tags in DashboardLayout)
