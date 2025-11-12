@@ -167,3 +167,32 @@
 - [x] Update Achievements page to track real progress
 - [x] Add study streak tracking
 - [x] Test all progress tracking features (fully tested - lesson completion, progress tracking, vocabulary filtering all working!)
+
+
+## Quiz Page Fix
+- [ ] Update Quiz page to display real progress data from localStorage
+- [ ] Test Quiz functionality with learned words
+
+
+## Word List Documentation
+- [x] Extract Oxford 3000 base words list with summary (2,933 base words)
+- [x] Extract complete Vocab112 word list (4,020 unique words)
+- [x] Identify and highlight inflections in Vocab112 list (1,428 inflections)
+- [x] Create summary showing: 2,592 Oxford base + 1,428 inflections = 4,020 total
+
+
+## Word List Comparison
+- [x] Extract words from Words_Outside_Oxford3000_InflectionAllowed.pdf (715 words)
+- [x] Compare PDF words with our Vocab112 inflections list (1,428 inflections)
+- [x] Identify matches and differences (309 matches, 406 only in PDF, 1,119 only in Vocab112)
+- [x] Generate comparison report
+
+
+## Official Oxford 3000 Verification
+- [ ] Search for official Oxford 3000 word list from authoritative sources
+- [ ] Verify the list contains exactly 3,000 words
+- [ ] Cross-reference Vocab112 curriculum against official list
+- [ ] Identify words in Vocab112 that aren't in official Oxford 3000
+- [ ] Identify Oxford 3000 words missing from Vocab112
+- [ ] Create action plan to fix discrepancies
+- [ ] Generate verification report

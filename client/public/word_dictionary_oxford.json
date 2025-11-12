@@ -299,12 +299,6 @@
     "ipa": "/əˈweɪ/",
     "pronunciation": "ã-UÉI"
   },
-  "awesome": {
-    "definition": "very good, impressive, or amazing",
-    "translation": "incrível, massa",
-    "ipa": "/ˈɔːsəm/",
-    "pronunciation": "Ó-sãm"
-  },
   "baby": {
     "definition": "a very young child",
     "translation": "bebê",
@@ -532,12 +526,6 @@
     "translation": "blog",
     "ipa": "/blɔːɡ/",
     "pronunciation": "blog"
-  },
-  "blond": {
-    "definition": "having light yellow hair color",
-    "translation": "loiro",
-    "ipa": "/blɑːnd/",
-    "pronunciation": "blond"
   },
   "blue": {
     "definition": "the color of the sky on a clear day",
@@ -946,12 +934,6 @@
     "translation": "faculdade, universidade",
     "ipa": "/ˈkɒlɪdʒ/",
     "pronunciation": "kóledj"
-  },
-  "color": {
-    "definition": "What you see like red, blue, green, yellow",
-    "translation": "cor",
-    "ipa": "/ˈkʌlə/",
-    "pronunciation": "kâler"
   },
   "come": {
     "definition": "To move toward the person speaking",
@@ -1643,12 +1625,6 @@
     "ipa": "/ˈfɑːðər/",
     "pronunciation": "fádher"
   },
-  "favorite": {
-    "definition": "The thing you like best",
-    "translation": "favorito",
-    "ipa": "/ˈfeɪvərɪt/",
-    "pronunciation": "fêivorite"
-  },
   "February": {
     "definition": "The second month of the year",
     "translation": "fevereiro",
@@ -1990,12 +1966,6 @@
     "translation": "avô/avó",
     "ipa": "/ˈɡrænperənt/",
     "pronunciation": "grén-pê-rent"
-  },
-  "gray": {
-    "definition": "The color between black and white",
-    "translation": "cinza",
-    "ipa": "/ɡreɪ/",
-    "pronunciation": "grêi"
   },
   "great": {
     "definition": "Very good, excellent, or important",
@@ -2885,12 +2855,6 @@
     "ipa": "/ˈmɑːdərn/",
     "pronunciation": "mó-dêrn"
   },
-  "mom": {
-    "definition": "Mother (informal way to say it)",
-    "translation": "mamãe",
-    "ipa": "/mɑːm/",
-    "pronunciation": "mâm"
-  },
   "moment": {
     "definition": "A very short period of time",
     "translation": "momento",
@@ -3029,18 +2993,6 @@
     "ipa": "/ˈnɛɡətɪv/",
     "pronunciation": "né-ga-tiv"
   },
-  "neighbor": {
-    "definition": "a person who lives near you",
-    "translation": "vizinho, vizinha",
-    "ipa": "/ˈneɪbər/",
-    "pronunciation": "nêi-bor"
-  },
-  "neighborhood": {
-    "definition": "an area where people live; the houses around your home",
-    "translation": "vizinhança, bairro",
-    "ipa": "/ˈneɪbərˌhʊd/",
-    "pronunciation": "nêi-bor-hud"
-  },
   "never": {
     "definition": "not at any time; not ever",
     "translation": "nunca",
@@ -3106,12 +3058,6 @@
     "translation": "noventa",
     "ipa": "/ˈnaɪnti/",
     "pronunciation": "náin-ti"
-  },
-  "no": {
-    "definition": "used to give a negative answer or refuse something",
-    "translation": "não",
-    "ipa": "/noʊ/",
-    "pronunciation": "nôu"
   },
   "no one": {
     "definition": "Not any person; nobody",
@@ -3190,12 +3136,6 @@
     "translation": "oceano",
     "ipa": "/ˈoʊʃən/",
     "pronunciation": "ôshan"
-  },
-  "o'clock": {
-    "definition": "Used to say what time it is",
-    "translation": "horas",
-    "ipa": "/əˈklɑːk/",
-    "pronunciation": "oclók"
   },
   "October": {
     "definition": "The tenth month of the year",
@@ -4637,18 +4577,6 @@
     "ipa": "/ðæt/",
     "pronunciation": "dât"
   },
-  "the": {
-    "definition": "Used before nouns to show they are specific",
-    "translation": "o, a, os, as",
-    "ipa": "/ðə/ or /ðiː/",
-    "pronunciation": "dê ou dí"
-  },
-  "theater": {
-    "definition": "A building where plays and shows are performed",
-    "translation": "teatro",
-    "ipa": "/ˈθiətər/",
-    "pronunciation": "sí-â-târ"
-  },
   "their": {
     "definition": "Belonging to them",
     "translation": "seu/sua/seus/suas (deles/delas)",
@@ -5357,12 +5285,6 @@
     "ipa": "/ˈjeloʊ/",
     "pronunciation": "iélou"
   },
-  "yes": {
-    "definition": "Word used to agree or say something is true",
-    "translation": "sim",
-    "ipa": "/jes/",
-    "pronunciation": "iés"
-  },
   "yesterday": {
     "definition": "The day before today",
     "translation": "ontem",
@@ -5567,12 +5489,6 @@
     "ipa": "/əˈmaʊnt/",
     "pronunciation": "amaunt"
   },
-  "analyze": {
-    "definition": "to study something carefully to understand it",
-    "translation": "analisar",
-    "ipa": "/ˈænəˌlaɪz/",
-    "pronunciation": "éna-laiz"
-  },
   "ancient": {
     "definition": "very old, from a long time ago",
     "translation": "antigo, ancestral",
@@ -5590,12 +5506,6 @@
     "translation": "qualquer pessoa, alguém",
     "ipa": "/ˈeniˌbɑdi/",
     "pronunciation": "éni-bádi"
-  },
-  "anymore": {
-    "definition": "not now, no longer happening",
-    "translation": "não mais, já não",
-    "ipa": "/ˌeniˈmɔːr/",
-    "pronunciation": "éni-mór"
   },
   "anyway": {
     "definition": "despite what was said, in any case",
@@ -5807,12 +5717,6 @@
     "ipa": "/bɪˈheɪv/",
     "pronunciation": "bi-réiv"
   },
-  "behavior": {
-    "definition": "The way someone acts or conducts themselves",
-    "translation": "comportamento",
-    "ipa": "/bɪˈheɪvjər/",
-    "pronunciation": "bi-réi-vior"
-  },
   "belong": {
     "definition": "To be the property of someone or fit in somewhere",
     "translation": "pertencer",
@@ -5999,12 +5903,6 @@
     "ipa": "/kæn/",
     "pronunciation": "kên"
   },
-  "candy": {
-    "definition": "Sweet food made with sugar",
-    "translation": "doce, bala",
-    "ipa": "/ˈkændi/",
-    "pronunciation": "kêndi"
-  },
   "care": {
     "definition": "To feel interest or concern about something or someone",
     "translation": "cuidar, importar-se",
@@ -6179,12 +6077,6 @@
     "ipa": "/ˈklɪrli/",
     "pronunciation": "klírli"
   },
-  "clerk": {
-    "definition": "A person who works in an office or store",
-    "translation": "balconista, funcionário",
-    "ipa": "/klɜːrk/",
-    "pronunciation": "klârk"
-  },
   "climate": {
     "definition": "The usual weather conditions in a particular area",
     "translation": "clima",
@@ -6196,12 +6088,6 @@
     "translation": "fechado",
     "ipa": "/kloʊzd/",
     "pronunciation": "klôusd"
-  },
-  "closet": {
-    "definition": "A small room or space for storing clothes",
-    "translation": "armário, closet",
-    "ipa": "/ˈklɑːzət/",
-    "pronunciation": "klózet"
   },
   "clothing": {
     "definition": "Items worn on the body like shirts, pants, dresses",
@@ -6364,12 +6250,6 @@
     "translation": "controlar, controle",
     "ipa": "/kənˈtrəʊl/",
     "pronunciation": "contról"
-  },
-  "cookie": {
-    "definition": "A small sweet cake that is usually round and flat",
-    "translation": "biscoito, cookie",
-    "ipa": "/ˈkʊki/",
-    "pronunciation": "cúqui"
   },
   "copy": {
     "definition": "To make something exactly the same as something else",
@@ -6563,12 +6443,6 @@
     "ipa": "/dɪˈzaɪnər/",
     "pronunciation": "di-zái-nêr"
   },
-  "dessert": {
-    "definition": "Sweet food eaten at the end of a meal",
-    "translation": "sobremesa",
-    "ipa": "/dɪˈzɜːrt/",
-    "pronunciation": "di-zârt"
-  },
   "destroy": {
     "definition": "To damage something completely so it cannot be used",
     "translation": "destruir",
@@ -6701,12 +6575,6 @@
     "ipa": "/ˈdaʊnloʊd/",
     "pronunciation": "DÁUN-lôud"
   },
-  "downtown": {
-    "definition": "The main business area of a city with offices and shops",
-    "translation": "centro da cidade",
-    "ipa": "/ˈdaʊntaʊn/",
-    "pronunciation": "dáun-táun"
-  },
   "drama": {
     "definition": "A serious play or movie, or exciting emotional events",
     "translation": "drama",
@@ -6808,12 +6676,6 @@
     "translation": "eletrônico",
     "ipa": "/ɪˌlekˈtrɑːnɪk/",
     "pronunciation": "i-lek-tró-nik"
-  },
-  "elevator": {
-    "definition": "A machine that carries people between floors in buildings",
-    "translation": "elevador",
-    "ipa": "/ˈeləveɪtər/",
-    "pronunciation": "é-le-vêi-tor"
   },
   "employ": {
     "definition": "To give someone a job or to use something",
@@ -7073,12 +6935,6 @@
     "ipa": "/ˈfiːmeɪl/",
     "pronunciation": "fí-mêil"
   },
-  "fever": {
-    "definition": "High body temperature when you are sick",
-    "translation": "febre",
-    "ipa": "/ˈfiːvər/",
-    "pronunciation": "fí-vâr"
-  },
   "fiction": {
     "definition": "Stories that are not real or true",
     "translation": "ficção",
@@ -7241,12 +7097,6 @@
     "ipa": "/ɡæp/",
     "pronunciation": "gáp"
   },
-  "garbage": {
-    "definition": "Waste materials that are thrown away; trash",
-    "translation": "lixo",
-    "ipa": "/ˈɡɑːrbɪdʒ/",
-    "pronunciation": "gárbidj"
-  },
   "gas": {
     "definition": "A substance like air that has no fixed shape",
     "translation": "gás, gasolina",
@@ -7312,12 +7162,6 @@
     "translation": "cumprimentar",
     "ipa": "/ɡriːt/",
     "pronunciation": "gríit"
-  },
-  "grocery": {
-    "definition": "A store that sells food and household items",
-    "translation": "mercearia",
-    "ipa": "/ˈɡroʊsəri/",
-    "pronunciation": "grôusseri"
   },
   "ground": {
     "definition": "The surface of the earth; the floor or land",
@@ -7691,12 +7535,6 @@
     "ipa": "/dʒæz/",
     "pronunciation": "djéz"
   },
-  "jewelry": {
-    "definition": "decorative objects like rings, necklaces worn on the body",
-    "translation": "joias, bijuterias",
-    "ipa": "/ˈdʒuːəlri/",
-    "pronunciation": "djú-el-ri"
-  },
   "joke": {
     "definition": "something said or done to make people laugh",
     "translation": "piada, brincadeira",
@@ -7997,12 +7835,6 @@
     "ipa": "/məˈtɪriəl/",
     "pronunciation": "matírial"
   },
-  "math": {
-    "definition": "The study of numbers, shapes, and calculations",
-    "translation": "matemática",
-    "ipa": "/mæθ/",
-    "pronunciation": "mát"
-  },
   "mathematics": {
     "definition": "The formal study of numbers, shapes, and mathematical relationships",
     "translation": "matemática",
@@ -8014,12 +7846,6 @@
     "translation": "assunto, matéria, importar",
     "ipa": "/ˈmætər/",
     "pronunciation": "mâter"
-  },
-  "mayor": {
-    "definition": "The elected leader of a city or town government",
-    "translation": "prefeito, prefeita",
-    "ipa": "/meɪər/",
-    "pronunciation": "mêier"
   },
   "media": {
     "definition": "Television, newspapers, radio, and internet that give information to people",
@@ -8326,12 +8152,6 @@
     "translation": "forno",
     "ipa": "/ˈʌvən/",
     "pronunciation": "á-ven"
-  },
-  "overseas": {
-    "definition": "In or to a foreign country across the sea",
-    "translation": "no exterior, ultramar",
-    "ipa": "/ˌəʊvərˈsiːz/",
-    "pronunciation": "ou-ver-síz"
   },
   "owner": {
     "definition": "A person who owns something",
@@ -8729,12 +8549,6 @@
     "ipa": "/reɪs/",
     "pronunciation": "REIS"
   },
-  "railroad": {
-    "definition": "a track with metal rails for trains to travel on",
-    "translation": "ferrovia",
-    "ipa": "/ˈreɪlroʊd/",
-    "pronunciation": "REIL-rôd"
-  },
   "raise": {
     "definition": "To lift something up or increase the amount",
     "translation": "levantar, aumentar",
@@ -8842,12 +8656,6 @@
     "translation": "referir-se, mencionar",
     "ipa": "/rɪˈfɜːr/",
     "pronunciation": "rifér"
-  },
-  "refrigerator": {
-    "definition": "A machine that keeps food cold and fresh",
-    "translation": "geladeira",
-    "ipa": "/rɪˈfrɪdʒəreɪtər/",
-    "pronunciation": "rifrídjerêitor"
   },
   "refuse": {
     "definition": "To say no or not accept something",
@@ -9341,12 +9149,6 @@
     "ipa": "/ˈsmoʊkɪŋ/",
     "pronunciation": "smôu-king"
   },
-  "sneaker": {
-    "definition": "A casual shoe made for sports or everyday wear",
-    "translation": "tênis",
-    "ipa": "/ˈsniːkər/",
-    "pronunciation": "sní-kêr"
-  },
   "soap": {
     "definition": "A cleaning substance used for washing hands, body, or objects",
     "translation": "sabão, sabonete",
@@ -9515,12 +9317,6 @@
     "ipa": "/stɔrm/",
     "pronunciation": "stórm"
   },
-  "stove": {
-    "definition": "A kitchen appliance used for cooking food with heat",
-    "translation": "fogão",
-    "ipa": "/stoʊv/",
-    "pronunciation": "stôuv"
-  },
   "straight": {
     "definition": "Not curved or bent; going in one direction only",
     "translation": "reto, direto",
@@ -9556,12 +9352,6 @@
     "translation": "estúpido, burro",
     "ipa": "/ˈstupɪd/",
     "pronunciation": "stúpid"
-  },
-  "subway": {
-    "definition": "An underground train system in a city",
-    "translation": "metrô",
-    "ipa": "/ˈsʌbweɪ/",
-    "pronunciation": "sâbuêi"
   },
   "succeed": {
     "definition": "To achieve what you wanted or planned to do",
@@ -9797,12 +9587,6 @@
     "ipa": "/ˈtʊrɪzəm/",
     "pronunciation": "túr-i-zm"
   },
-  "toward": {
-    "definition": "in the direction of someone or something",
-    "translation": "em direção a, para",
-    "ipa": "/tɔːrd/",
-    "pronunciation": "tóurd"
-  },
   "towel": {
     "definition": "a piece of cloth used for drying your body",
     "translation": "toalha",
@@ -9844,18 +9628,6 @@
     "translation": "treinamento",
     "ipa": "/ˈtreɪnɪŋ/",
     "pronunciation": "tréi-ning"
-  },
-  "transportation": {
-    "definition": "The way people or things move from place to place",
-    "translation": "transporte",
-    "ipa": "/ˌtrænspərˈteɪʃən/",
-    "pronunciation": "trans-pər-téi-shən"
-  },
-  "trash": {
-    "definition": "Things you throw away because they are not needed",
-    "translation": "lixo",
-    "ipa": "/træʃ/",
-    "pronunciation": "trásh"
   },
   "traveler": {
     "definition": "A person who goes from one place to another",
@@ -10427,29 +10199,11 @@
     "ipa": "/ɔːˈθɒrəti/",
     "pronunciation": "ô-ZÔ-ri-ti"
   },
-  "automatic": {
-    "definition": "Working by itself without human control",
-    "translation": "automático",
-    "ipa": "/ˌɔːtəˈmætɪk/",
-    "pronunciation": "ô-tô-MÁ-tik"
-  },
-  "automatically": {
-    "definition": "Happening by itself without someone doing it",
-    "translation": "automaticamente",
-    "ipa": "/ˌɔːtəˈmætɪkli/",
-    "pronunciation": "ô-tô-MÁ-ti-kli"
-  },
   "aware": {
     "definition": "Knowing about something or noticing it",
     "translation": "ciente, consciente",
     "ipa": "/əˈweər/",
     "pronunciation": "ê-UÊR"
-  },
-  "backward": {
-    "definition": "Moving toward the back or in the opposite direction",
-    "translation": "para trás, retrógrado",
-    "ipa": "/ˈbækwərd/",
-    "pronunciation": "BÁK-uord"
   },
   "bake": {
     "definition": "To cook food in an oven using dry heat",
@@ -10805,12 +10559,6 @@
     "ipa": "/kəˈlekʃən/",
     "pronunciation": "colékshan"
   },
-  "colored": {
-    "definition": "Having color; not black, white, or transparent",
-    "translation": "colorido",
-    "ipa": "/ˈkʌlərd/",
-    "pronunciation": "cólard"
-  },
   "combine": {
     "definition": "To join or mix two or more things together",
     "translation": "combinar, unir",
@@ -10978,12 +10726,6 @@
     "translation": "convencer",
     "ipa": "/kənˈvɪns/",
     "pronunciation": "kên-VÍNS"
-  },
-  "corn": {
-    "definition": "A tall plant with yellow seeds used as food",
-    "translation": "milho",
-    "ipa": "/kɔːrn/",
-    "pronunciation": "KÔRN"
   },
   "costume": {
     "definition": "Special clothes worn to look like someone else",
@@ -11489,12 +11231,6 @@
     "ipa": "/ˌeksɪˈbɪʃən/",
     "pronunciation": "ek-si-bí-shen"
   },
-  "exit": {
-    "definition": "To leave or go out of a place",
-    "translation": "sair, partir",
-    "ipa": "/ˈeɡzɪt/",
-    "pronunciation": "ÉG-zit"
-  },
   "expand": {
     "definition": "To become bigger or make something bigger",
     "translation": "expandir, ampliar",
@@ -11578,12 +11314,6 @@
     "translation": "favorecer, preferir",
     "ipa": "/ˈfeɪvər/",
     "pronunciation": "fei-var"
-  },
-  "federal": {
-    "definition": "Related to the national government of a country",
-    "translation": "federal",
-    "ipa": "/ˈfɛdərəl/",
-    "pronunciation": "fé-de-ral"
   },
   "fence": {
     "definition": "A barrier made of wood or metal around land",
@@ -11908,12 +11638,6 @@
     "translation": "altamente, muito",
     "ipa": "/ˈhaɪli/",
     "pronunciation": "ráili"
-  },
-  "highway": {
-    "definition": "a main road for fast traffic between cities",
-    "translation": "rodovia",
-    "ipa": "/ˈhaɪweɪ/",
-    "pronunciation": "ráiuêi"
   },
   "hire": {
     "definition": "to pay someone to work for you",
@@ -12959,12 +12683,6 @@
     "ipa": "/prɪnˈses/",
     "pronunciation": "prin-SÉS"
   },
-  "principal": {
-    "definition": "Most important; the head of a school",
-    "translation": "principal; diretor",
-    "ipa": "/ˈprɪnsəpəl/",
-    "pronunciation": "PRIN-si-pôl"
-  },
   "printing": {
     "definition": "Making copies of text or pictures on paper",
     "translation": "impressão, imprimir",
@@ -13931,23 +13649,11 @@
     "ipa": "/ˈtaɪni/",
     "pronunciation": "táini"
   },
-  "tire": {
-    "definition": "To become tired; rubber wheel covering",
-    "translation": "cansar; pneu",
-    "ipa": "/ˈtaɪər/",
-    "pronunciation": "táier"
-  },
   "toe": {
     "definition": "One of the five parts at the end of your foot",
     "translation": "dedo do pé",
     "ipa": "/toʊ/",
     "pronunciation": "tôu"
-  },
-  "ton": {
-    "definition": "A unit of weight equal to 1000 kilograms",
-    "translation": "tonelada",
-    "ipa": "/tʌn/",
-    "pronunciation": "tân"
   },
   "tongue": {
     "definition": "The soft part inside your mouth for tasting and speaking",
@@ -14393,12 +14099,6 @@
     "ipa": "/əˈfer/",
     "pronunciation": "a-FÉR"
   },
-  "afterward": {
-    "definition": "At a later time; after something happens",
-    "translation": "depois, em seguida",
-    "ipa": "/ˈæftərwərd/",
-    "pronunciation": "ÁF-ter-uard"
-  },
   "agency": {
     "definition": "An organization that provides a particular service",
     "translation": "agência",
@@ -14596,12 +14296,6 @@
     "translation": "tentar, tentativa",
     "ipa": "/əˈtempt/",
     "pronunciation": "â-TÉMPT"
-  },
-  "attorney": {
-    "definition": "A lawyer who represents people in legal matters",
-    "translation": "advogado",
-    "ipa": "/əˈtɜːrni/",
-    "pronunciation": "a-TOR-ni"
   },
   "bacteria": {
     "definition": "Very small living things that can cause disease",
@@ -14927,12 +14621,6 @@
     "ipa": "/kənˈfjuzɪŋ/",
     "pronunciation": "cên-fiú-zing"
   },
-  "congress": {
-    "definition": "A formal meeting of representatives to discuss important matters",
-    "translation": "congresso",
-    "ipa": "/ˈkɑŋɡrəs/",
-    "pronunciation": "cón-grês"
-  },
   "conscious": {
     "definition": "Awake and aware of what is happening around you",
     "translation": "consciente",
@@ -15209,12 +14897,6 @@
     "ipa": "/dɪˈfend/",
     "pronunciation": "di-FÊND"
   },
-  "defense": {
-    "definition": "protection from attack or the act of defending",
-    "translation": "defesa, proteção",
-    "ipa": "/dɪˈfens/",
-    "pronunciation": "di-FÊNS"
-  },
   "delay": {
     "definition": "to make something happen later than planned",
     "translation": "atrasar, demora",
@@ -15323,12 +15005,6 @@
     "ipa": "/dɪsˈɒnɪst/",
     "pronunciation": "dis-ô-nist"
   },
-  "disk": {
-    "definition": "A flat, round object used to store computer data",
-    "translation": "disco",
-    "ipa": "/dɪsk/",
-    "pronunciation": "disk"
-  },
   "dismiss": {
     "definition": "To send someone away or refuse to consider something",
     "translation": "dispensar, descartar",
@@ -15370,12 +15046,6 @@
     "translation": "dominar",
     "ipa": "/ˈdɒmɪneɪt/",
     "pronunciation": "dô-mi-néit"
-  },
-  "downward": {
-    "definition": "Moving or pointing toward a lower position",
-    "translation": "para baixo",
-    "ipa": "/ˈdaʊnwəd/",
-    "pronunciation": "dáun-uórd"
   },
   "dozen": {
     "definition": "A group of twelve things",
@@ -15568,12 +15238,6 @@
     "translation": "executivo",
     "ipa": "/ɪɡˈzekjətɪv/",
     "pronunciation": "ig-ZÉ-kiu-tiv"
-  },
-  "exhibit": {
-    "definition": "To show something publicly for people to see",
-    "translation": "exibir, expor",
-    "ipa": "/ɪɡˈzɪbɪt/",
-    "pronunciation": "ig-ZÍ-bit"
   },
   "existence": {
     "definition": "The state of being real or alive",
@@ -15827,12 +15491,6 @@
     "ipa": "/ˈɡʌvərn/",
     "pronunciation": "gávern"
   },
-  "governor": {
-    "definition": "a person who leads a state or region",
-    "translation": "governador",
-    "ipa": "/ˈɡʌvərnər/",
-    "pronunciation": "gávernor"
-  },
   "grab": {
     "definition": "to take hold of something quickly and firmly",
     "translation": "agarrar, pegar",
@@ -16073,12 +15731,6 @@
     "ipa": "/ˈɪnər/",
     "pronunciation": "Í-nar"
   },
-  "inquiry": {
-    "definition": "An act of asking for information or investigating",
-    "translation": "consulta, investigação",
-    "ipa": "/ɪnˈkwaɪəri/",
-    "pronunciation": "in-KUÁI-a-ri"
-  },
   "insight": {
     "definition": "A deep understanding of a person or situation",
     "translation": "percepção, discernimento",
@@ -16199,12 +15851,6 @@
     "ipa": "/ˈdʒʌstɪfaɪ/",
     "pronunciation": "djás-ti-fái"
   },
-  "labor": {
-    "definition": "Physical or mental work, especially hard work",
-    "translation": "trabalho",
-    "ipa": "/ˈleɪbər/",
-    "pronunciation": "lêi-bôr"
-  },
   "landscape": {
     "definition": "The natural features of an area of land",
     "translation": "paisagem",
@@ -16240,12 +15886,6 @@
     "translation": "inclinar-se",
     "ipa": "/liːn/",
     "pronunciation": "lín"
-  },
-  "license": {
-    "definition": "Official permission to do, use, or own something",
-    "translation": "licença",
-    "ipa": "/ˈlaɪsəns/",
-    "pronunciation": "lái-sêns"
   },
   "limited": {
     "definition": "Small in amount or restricted in some way",
@@ -16540,12 +16180,6 @@
     "translation": "ofender",
     "ipa": "/əˈfend/",
     "pronunciation": "â-fênd"
-  },
-  "offense": {
-    "definition": "Something that upsets or hurts someone's feelings",
-    "translation": "ofensa",
-    "ipa": "/əˈfens/",
-    "pronunciation": "â-fêns"
   },
   "offensive": {
     "definition": "Rude or likely to upset people",
@@ -17183,18 +16817,6 @@
     "ipa": "/self/",
     "pronunciation": "self"
   },
-  "senate": {
-    "definition": "The upper house of government that makes laws",
-    "translation": "senado",
-    "ipa": "/ˈsenət/",
-    "pronunciation": "SÉ-net"
-  },
-  "senator": {
-    "definition": "A person who is elected to work in the senate",
-    "translation": "senador",
-    "ipa": "/ˈsenətər/",
-    "pronunciation": "SÉ-ne-ter"
-  },
   "senior": {
     "definition": "Older in age or higher in rank than others",
     "translation": "sênior, idoso",
@@ -17692,12 +17314,6 @@
     "translation": "superior, de cima",
     "ipa": "/ˈʌpər/",
     "pronunciation": "ˈáper"
-  },
-  "upward": {
-    "definition": "Moving or pointing toward a higher position",
-    "translation": "para cima, ascendente",
-    "ipa": "/ˈʌpwərd/",
-    "pronunciation": "ˈápuard"
   },
   "urban": {
     "definition": "Related to cities and town areas",
