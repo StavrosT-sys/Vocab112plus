@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { UserProgress } from '@/types/lesson';
 
-const STORAGE_KEY = 'esl-course-progress';
+const STORAGE_KEY = 'vocab112_progress';
 
 const defaultProgress: UserProgress = {
   completedLessons: [],
@@ -36,6 +36,11 @@ export function useProgress() {
   };
 
   const completeLesson = (day: number, wordsLearned: number) => {
+    // Don't complete if already completed
+    if (progress.completedLessons.includes(day)) {
+      return;
+    }
+
     const today = new Date().toISOString().split('T')[0];
     const lastStudied = progress.lastStudiedDate.split('T')[0];
     
@@ -55,7 +60,7 @@ export function useProgress() {
 
     saveProgress({
       completedLessons: Array.from(new Set([...progress.completedLessons, day])),
-      currentDay: day + 1,
+      currentDay: Math.max(day + 1, progress.currentDay),
       lastStudiedDate: new Date().toISOString(),
       streak: newStreak,
       totalWordsLearned: progress.totalWordsLearned + wordsLearned,
@@ -67,10 +72,20 @@ export function useProgress() {
     setProgress(defaultProgress);
   };
 
+  const getTotalCompletedLessons = () => {
+    return progress.completedLessons.length;
+  };
+
+  const getCurrentWeek = () => {
+    return Math.floor(progress.completedLessons.length / 7) + 1;
+  };
+
   return {
     progress,
     completeLesson,
     resetProgress,
     isLessonCompleted: (day: number) => progress.completedLessons.includes(day),
+    getTotalCompletedLessons,
+    getCurrentWeek,
   };
 }

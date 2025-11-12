@@ -23,17 +23,18 @@ export default function LessonView() {
   const day = parseInt(params?.day || '1');
   // For Oxford 3000, lessons use 'id' field instead of 'day'
   const lesson = lessons.find(l => (l.day || l.id) === day);
-  const isCompleted = isLessonCompleted(lesson?.id || day);
-  const isReview = lesson?.new_words_count === 0;
+  const isCompleted = isLessonCompleted(lesson?.day || day);
+  const isReview = lesson?.new_words?.length === 0 || lesson?.is_review;
 
   const handleCompleteLesson = () => {
-    if (!lesson || isCompleted) return;
-
-    completeLesson(lesson.day || lesson.id, lesson.new_words_count);
+    if (!lesson || isCompleted) {
+      return;
+    }
+    completeLesson(lesson.day, lesson.new_words?.length || 0);
     setShowCelebration(true);
     celebrateLessonComplete();
     toast.success('Parabéns! Lição completada! 🎉', {
-      description: `Você aprendeu ${lesson.new_words_count} novas palavras!`,
+      description: `Você aprendeu ${lesson.new_words?.length || 0} novas palavras!`,
       duration: 4000,
     });
 
@@ -154,7 +155,7 @@ export default function LessonView() {
                     <span>Practice and review previously learned material</span>
                   ) : (
                     <span>
-                      Learn {lesson.new_words_count} new words • {lesson.phrases.length} phrases • {lesson.cumulative_count} total words
+                      Learn {lesson.new_words?.length || 0} new words • {lesson.phrases.length} phrases • {lesson.total_words_learned} total words
                     </span>
                   )}
                 </CardDescription>
@@ -169,7 +170,7 @@ export default function LessonView() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Trophy className="w-5 h-5 text-accent-foreground" />
-                New Words ({lesson.new_words_count})
+                New Words ({lesson.new_words?.length || 0})
               </CardTitle>
               <CardDescription>
                 These are the new words you'll learn in this lesson

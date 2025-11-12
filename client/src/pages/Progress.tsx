@@ -31,9 +31,9 @@ export default function Progress() {
     
     weekNumbers.forEach((weekNum) => {
       const weekLessons = lessons.filter(l => l.week === weekNum);
-      const completed = weekLessons.filter(l => progress.completedLessons.includes(l.id));
-      const totalWords = weekLessons.reduce((sum, l) => sum + l.new_words_count, 0);
-      const learnedWords = completed.reduce((sum, l) => sum + l.new_words_count, 0);
+      const completed = weekLessons.filter(l => progress.completedLessons.includes(l.day));
+      const totalWords = weekLessons.reduce((sum, l) => sum + (l.new_words?.length || 0), 0);
+      const learnedWords = completed.reduce((sum, l) => sum + (l.new_words?.length || 0), 0);
 
       weeks.push({
         week: weekNum,

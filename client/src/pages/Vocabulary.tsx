@@ -19,11 +19,10 @@ export default function Vocabulary() {
     const words: Array<{ word: string; day: number; week: number; lesson: string }> = [];
     
     lessons.forEach(lesson => {
-      // For Oxford 3000 structure, show all lessons (no day restriction)
-      // For legacy structure, check day
-      const shouldInclude = lesson.day ? lesson.day <= progress.currentDay : true;
+      // Only show words from completed lessons
+      const isCompleted = progress.completedLessons.includes(lesson.day);
       
-      if (shouldInclude && lesson.new_words.length > 0) {
+      if (isCompleted && lesson.new_words && lesson.new_words.length > 0) {
         lesson.new_words.forEach(word => {
           words.push({
             word,
