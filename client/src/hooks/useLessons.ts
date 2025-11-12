@@ -14,7 +14,15 @@ export function useLessons() {
       })
       .then(data => {
         // Extract lessons array from Oxford data structure
-        setLessons(data.lessons || data);
+        const lessonsData = data.lessons || data;
+        
+        // Map Oxford data structure to expected Lesson type
+        const mappedLessons = lessonsData.map((lesson: any) => ({
+          ...lesson,
+          new_words_count: lesson.word_count || lesson.new_words?.length || 0,
+        }));
+        
+        setLessons(mappedLessons);
         setLoading(false);
       })
       .catch(err => {

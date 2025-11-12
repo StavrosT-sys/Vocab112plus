@@ -87,3 +87,9 @@
 - ✅ Progress tracking
 - ✅ Achievements system
 - ✅ Responsive design
+
+## Bug Fixes (Current Session)
+- [x] Fix lesson word counts not displaying on lesson cards
+- [x] Verify lesson data structure matches UI expectations  
+- [x] Fix lesson detail page loading (lesson.id routing)
+- [x] Test all CEFR levels display correctly

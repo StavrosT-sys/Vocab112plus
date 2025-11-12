@@ -21,8 +21,9 @@ export default function LessonView() {
   const [showCelebration, setShowCelebration] = useState(false);
 
   const day = parseInt(params?.day || '1');
-  const lesson = lessons.find(l => l.day === day);
-  const isCompleted = isLessonCompleted(day);
+  // For Oxford 3000, lessons use 'id' field instead of 'day'
+  const lesson = lessons.find(l => (l.day || l.id) === day);
+  const isCompleted = isLessonCompleted(lesson?.id || day);
   const isReview = lesson?.new_words_count === 0;
 
   const handleCompleteLesson = () => {
