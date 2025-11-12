@@ -30,7 +30,9 @@ export function WordTooltip({ word, children }: WordTooltipProps) {
     <TooltipProvider delayDuration={200}>
       <Tooltip>
         <TooltipTrigger asChild>
-          {children}
+          <span className="inline-block">
+            {children}
+          </span>
         </TooltipTrigger>
         <TooltipContent 
           side="top" 

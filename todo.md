@@ -136,3 +136,7 @@
 - [x] Confirmed: Only Oxford 3000 words are used in curriculum
 - [x] Approved curriculum (ESL_Course_112_Lessons_FINAL.md) is correct as-is
 - [x] Update UI to show correct word counts and structure (4025 total introductions from 3000 Oxford words)
+
+
+## New Bug Fix
+- [x] Fix error button appearing on lesson pages (fixed nested button issue in WordTooltip component)
