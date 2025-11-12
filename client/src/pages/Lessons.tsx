@@ -3,7 +3,7 @@ import { useProgress } from '@/hooks/useProgress';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
-import { CheckCircle2, Circle, Lock } from 'lucide-react';
+import { CheckCircle2, Circle, Lock, BookOpen, RefreshCw } from 'lucide-react';
 import { Skeleton } from '@/components/ui/skeleton';
 import { cn } from '@/lib/utils';
 
@@ -29,22 +29,18 @@ export default function Lessons() {
     );
   }
 
-  // Group lessons by CEFR level
-  const levelGroups = lessons.reduce((acc, lesson) => {
-    const level = lesson.level || 'A1';
-    if (!acc[level]) acc[level] = [];
-    acc[level].push(lesson);
+  // Group lessons by week
+  const weekGroups = lessons.reduce((acc, lesson) => {
+    const week = lesson.week || 1;
+    if (!acc[week]) acc[week] = [];
+    acc[week].push(lesson);
     return acc;
-  }, {} as Record<string, typeof lessons>);
+  }, {} as Record<number, typeof lessons>);
 
-  // CEFR level order
-  const levelOrder = ['A1', 'A2', 'B1', 'B2'];
-  const levelNames = {
-    A1: 'Beginner',
-    A2: 'Elementary',
-    B1: 'Intermediate',
-    B2: 'Upper Intermediate'
-  };
+  // Sort weeks
+  const sortedWeeks = Object.keys(weekGroups)
+    .map(Number)
+    .sort((a, b) => a - b);
 
   return (
     <div className="p-8 space-y-8">
@@ -54,85 +50,89 @@ export default function Lessons() {
           All Lessons
         </h1>
         <p className="text-lg text-muted-foreground">
-          102 lessons organized by CEFR levels (A1 to B2)
+          112 lessons organized by grammar progression over 16 weeks
         </p>
       </div>
 
-      {/* CEFR Levels */}
-      {levelOrder.map(level => {
-        const levelLessons = levelGroups[level] || [];
-        if (levelLessons.length === 0) return null;
+      {/* Weeks */}
+      {sortedWeeks.map(week => {
+        const weekLessons = weekGroups[week] || [];
+        if (weekLessons.length === 0) return null;
         
-        const completedInLevel = levelLessons.filter(l => isLessonCompleted(l.id)).length;
+        const completedInWeek = weekLessons.filter(l => isLessonCompleted(l.id)).length;
+        const totalWords = weekLessons.reduce((sum, l) => sum + (l.new_words_count || 0), 0);
 
         return (
-          <div key={level} className="space-y-4">
-            {/* Level Header */}
+          <div key={week} className="space-y-4">
+            {/* Week Header */}
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="text-2xl font-bold text-foreground flex items-center gap-3">
-                  {level} - {levelNames[level as keyof typeof levelNames]}
+                  Week {week}
                 </h2>
                 <p className="text-sm text-muted-foreground mt-1">
-                  {completedInLevel} of {levelLessons.length} lessons completed
+                  {completedInWeek} of {weekLessons.length} lessons completed • {totalWords} new words
                 </p>
               </div>
               <Badge variant="outline" className="text-sm">
-                {levelLessons.length} lessons
+                {weekLessons.length} lessons
               </Badge>
             </div>
 
             {/* Lesson Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-              {levelLessons.map(lesson => {
+              {weekLessons.map(lesson => {
                 const completed = isLessonCompleted(lesson.id);
-                const isReview = lesson.new_words_count === 0;
+                const isReview = lesson.is_review || lesson.new_words_count === 0;
 
                 return (
                   <Link key={lesson.id} href={`/lesson/${lesson.id}`}>
                     <Card
                       className={cn(
                         'transition-all hover:shadow-lg cursor-pointer h-full',
-                        completed && 'bg-muted/30'
+                        completed && 'bg-muted/30',
+                        isReview && 'border-secondary/50'
                       )}
                     >
                       <CardHeader className="pb-3">
                         <div className="flex items-start justify-between gap-2">
                           <div className="flex-1">
-                            <CardTitle className="text-sm font-semibold text-muted-foreground mb-1">
-                              Lesson {lesson.id}
-                            </CardTitle>
-                            <CardDescription className="text-base font-semibold text-foreground line-clamp-2">
+                            <div className="flex items-center gap-2 mb-1">
+                              <span className="text-xs font-medium text-muted-foreground">
+                                Day {lesson.day}
+                              </span>
+                              {isReview && (
+                                <Badge variant="secondary" className="text-xs">
+                                  <RefreshCw className="w-3 h-3 mr-1" />
+                                  Review
+                                </Badge>
+                              )}
+                            </div>
+                            <CardTitle className="text-base leading-tight">
                               {lesson.title}
-                            </CardDescription>
+                            </CardTitle>
                           </div>
-                          <div>
-                            {completed ? (
-                              <CheckCircle2 className="w-5 h-5 text-secondary" />
-                            ) : (
-                              <Circle className="w-5 h-5 text-muted-foreground" />
-                            )}
-                          </div>
+                          {completed ? (
+                            <CheckCircle2 className="w-5 h-5 text-green-500 flex-shrink-0" />
+                          ) : (
+                            <Circle className="w-5 h-5 text-muted-foreground flex-shrink-0" />
+                          )}
                         </div>
                       </CardHeader>
-                      <CardContent className="space-y-2">
-                        {isReview ? (
-                          <Badge variant="outline" className="text-xs">
-                            Review Lesson
-                          </Badge>
-                        ) : (
-                          <div className="flex flex-wrap gap-2 text-xs text-muted-foreground">
-                            <span className="flex items-center gap-1">
-                              <span className="font-semibold text-primary">
-                                {lesson.new_words_count}
-                              </span>
-                              new words
+                      <CardContent>
+                        <div className="space-y-2 text-sm">
+                          {!isReview && (
+                            <div className="flex items-center gap-2 text-muted-foreground">
+                              <BookOpen className="w-4 h-4" />
+                              <span>{lesson.new_words_count} new words</span>
+                            </div>
+                          )}
+                          <div className="flex items-center gap-2 text-muted-foreground">
+                            <span className="text-xs">
+                              {lesson.phrases_count || 0} phrases
                             </span>
-                            <span>•</span>
-                            <span>{lesson.phrases.length} phrases</span>
                           </div>
-                        )}
-
+                        </div>
                       </CardContent>
                     </Card>
                   </Link>

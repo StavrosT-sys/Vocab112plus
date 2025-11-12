@@ -115,3 +115,24 @@
 
 ## Critical Bug Fix
 - [x] Fix error button appearing on Progress/Achievements pages (fixed nested anchor tags in DashboardLayout)
+
+
+## CRITICAL: Complete Rebuild Required
+- [x] Review ESL_Course_112_Lessons_FINAL.md to understand correct structure
+- [x] Implement proper 112-lesson structure (not 102)
+- [x] Follow correct grammar progression
+- [x] Include all 3000 Oxford words (4,020 unique + 5 duplicates = 4,025 total)
+- [x] Add review lessons (21 review lessons every 7th day)
+- [x] Fix weeks/days terminology (16 weeks structure)
+- [x] Ensure accurate word counts (cumulative tracking working)
+- [x] Regenerate all lesson data files (lessons_oxford.json created)
+- [x] Update UI to match correct structure (Landing, Lessons, Progress, Vocabulary, Achievements)
+
+
+## CRITICAL: Word Count Verification
+- [x] Verify Oxford 3000 word list contains exactly 3,000 words (confirmed)
+- [x] Analyze why curriculum shows 4,020+ words instead of 3,000 (words introduced multiple times for different parts of speech)
+- [x] Confirmed: Curriculum correctly follows inflection rules
+- [x] Confirmed: Only Oxford 3000 words are used in curriculum
+- [x] Approved curriculum (ESL_Course_112_Lessons_FINAL.md) is correct as-is
+- [x] Update UI to show correct word counts and structure (4025 total introductions from 3000 Oxford words)

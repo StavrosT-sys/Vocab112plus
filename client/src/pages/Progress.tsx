@@ -26,19 +26,18 @@ export default function Progress() {
       learnedWords: number;
     }> = [];
 
-    // For Oxford 3000, group by CEFR level instead of week
-    const levels = ['A1', 'A2', 'B1', 'B2'];
+    // Group lessons by week (1-16)
+    const weekNumbers = Array.from(new Set(lessons.map(l => l.week))).sort((a, b) => a - b);
     
-    levels.forEach((level, index) => {
-      const levelLessons = lessons.filter(l => l.level === level);
-      const completed = levelLessons.filter(l => progress.completedLessons.includes(l.id));
-      const totalWords = levelLessons.reduce((sum, l) => sum + l.new_words_count, 0);
+    weekNumbers.forEach((weekNum) => {
+      const weekLessons = lessons.filter(l => l.week === weekNum);
+      const completed = weekLessons.filter(l => progress.completedLessons.includes(l.id));
+      const totalWords = weekLessons.reduce((sum, l) => sum + l.new_words_count, 0);
       const learnedWords = completed.reduce((sum, l) => sum + l.new_words_count, 0);
-      const week = index + 1; // Use level index as week number for display
 
       weeks.push({
-        week,
-        totalLessons: levelLessons.length,
+        week: weekNum,
+        totalLessons: weekLessons.length,
         completedLessons: completed.length,
         totalWords,
         learnedWords,

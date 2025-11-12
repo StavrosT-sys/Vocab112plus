@@ -11,7 +11,7 @@ export const generateProgressReport = (progress: ProgressData, lessons: Lesson[]
   const completionRate = ((progress.completedLessons.length / 112) * 100).toFixed(1);
   const currentWeek = Math.ceil(progress.currentDay / 7);
 
-  // Calculate progress by CEFR level (adapted for Oxford 3000)
+  // Calculate progress by week (1-16)
   const weeklyStats: Array<{
     week: number;
     totalLessons: number;
@@ -19,18 +19,18 @@ export const generateProgressReport = (progress: ProgressData, lessons: Lesson[]
     totalWords: number;
     learnedWords: number;
   }> = [];
-  const levels = ['A1', 'A2', 'B1', 'B2'];
   
-  levels.forEach((level, index) => {
-    const week = index + 1;
-    const levelLessons = lessons.filter(l => l.level === level);
-    const completed = levelLessons.filter(l => progress.completedLessons.includes(l.id));
-    const totalWords = levelLessons.reduce((sum, l) => sum + l.new_words_count, 0);
+  const weekNumbers = Array.from(new Set(lessons.map(l => l.week))).sort((a, b) => a - b);
+  
+  weekNumbers.forEach((weekNum) => {
+    const weekLessons = lessons.filter(l => l.week === weekNum);
+    const completed = weekLessons.filter(l => progress.completedLessons.includes(l.id));
+    const totalWords = weekLessons.reduce((sum, l) => sum + l.new_words_count, 0);
     const learnedWords = completed.reduce((sum, l) => sum + l.new_words_count, 0);
 
     weeklyStats.push({
-      week,
-      totalLessons: levelLessons.length,
+      week: weekNum,
+      totalLessons: weekLessons.length,
       completedLessons: completed.length,
       totalWords,
       learnedWords,
