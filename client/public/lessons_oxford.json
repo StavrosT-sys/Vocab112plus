@@ -70,10 +70,40 @@
       "ought",
       "hollow",
       "bomb",
-      "rock"
+      "rock",
+      "ah",
+      "1 / ",
+      "2 / ",
+      "3 / ",
+      "4 / ",
+      "5 / ",
+      "6 / ",
+      "7 / ",
+      "8 / ",
+      "9 / ",
+      "10 / ",
+      "11 / ",
+      "12 / ",
+      "adj.",
+      "ah exclam.",
+      "bye exclam.",
+      "dear exclam.",
+      "goodbye exclam./n.",
+      "hello exclam./n.",
+      "hey exclam.",
+      "hi exclam.",
+      "no exclam.",
+      "oh exclam.",
+      "ok exclam.",
+      "please exclam.",
+      "thanks exclam.",
+      "welcome exclam.",
+      "wow exclam.",
+      "yeah exclam.",
+      "yes exclam."
     ],
     "new_words_count": 65,
-    "total_words_learned": 66,
+    "total_words_learned": 96,
     "phrases": [
       "I am an adult.",
       "You are above the age of 18.",
@@ -164,10 +194,11 @@
       "practical",
       "cite",
       "nevertheless",
-      "delight"
+      "delight",
+      "bye"
     ],
     "new_words_count": 44,
-    "total_words_learned": 113,
+    "total_words_learned": 144,
     "phrases": [
       "I am at the beach in April.",
       "You are an awesome artist.",
@@ -258,10 +289,11 @@
       "ski",
       "declare",
       "delighted",
-      "incredibly"
+      "incredibly",
+      "dear"
     ],
     "new_words_count": 43,
-    "total_words_learned": 160,
+    "total_words_learned": 192,
     "phrases": [
       "I am not bored in my bedroom.",
       "She is not behind the big blue boat.",
@@ -369,10 +401,11 @@
       "tax",
       "monitor",
       "graduate",
-      "all right"
+      "all right",
+      "goodbye"
     ],
     "new_words_count": 62,
-    "total_words_learned": 225,
+    "total_words_learned": 258,
     "phrases": [
       "Is the boy busy at the cafe?",
       "Are you a boyfriend or just a friend?",
@@ -492,10 +525,23 @@
       "anything",
       "reality",
       "tin",
-      "distribute"
+      "distribute",
+      "one",
+      "ten",
+      "eleven",
+      "twelve",
+      "two",
+      "three",
+      "four",
+      "five",
+      "six",
+      "seven",
+      "eight",
+      "nine",
+      "hello"
     ],
     "new_words_count": 73,
-    "total_words_learned": 300,
+    "total_words_learned": 346,
     "phrases": [
       "I have a chair in my classroom.",
       "Can you change a color on the chart?",
@@ -626,10 +672,11 @@
       "relate",
       "stand",
       "unfortunately",
-      "thousand"
+      "thousand",
+      "hey"
     ],
     "new_words_count": 93,
-    "total_words_learned": 394,
+    "total_words_learned": 441,
     "phrases": [
       "The cows drink cream from cups on the farm.",
       "My cousins enjoy dancing at different dance courses.",
@@ -673,9 +720,11 @@
     "day": 7,
     "week": 1,
     "title": "Review and Practice",
-    "new_words": [],
+    "new_words": [
+      "hi"
+    ],
     "new_words_count": 0,
-    "total_words_learned": 394,
+    "total_words_learned": 442,
     "phrases": [
       "I am always happy in the afternoon.",
       "Are you afraid of the big dog?",
@@ -767,10 +816,11 @@
       "similarly",
       "pop",
       "talk",
-      "obey"
+      "obey",
+      "no"
     ],
     "new_words_count": 49,
-    "total_words_learned": 445,
+    "total_words_learned": 494,
     "phrases": [
       "This dictionary is very useful for my diet plan.",
       "That dog is lying down near the door.",
@@ -878,10 +928,11 @@
       "acknowledge",
       "viewer",
       "pencil",
-      "any more"
+      "any more",
+      "oh"
     ],
     "new_words_count": 71,
-    "total_words_learned": 517,
+    "total_words_learned": 567,
     "phrases": [
       "My elephant is very famous in our family.",
       "Your eleven emails need a reply before the evening ends.",
@@ -986,10 +1037,11 @@
       "expose",
       "grandparent",
       "step",
-      "dialogue"
+      "dialogue",
+      "ok"
     ],
     "new_words_count": 63,
-    "total_words_learned": 577,
+    "total_words_learned": 628,
     "phrases": [
       "His farm is very big and has many animals.",
       "Her father is a farmer who works fast every day.",
@@ -1088,10 +1140,11 @@
       "knock",
       "basis",
       "explode",
-      "criticize"
+      "criticize",
+      "please"
     ],
     "new_words_count": 55,
-    "total_words_learned": 631,
+    "total_words_learned": 683,
     "phrases": [
       "I form a group with my friends every Friday.",
       "She gives a glass of water to her grandmother.",
@@ -1177,10 +1230,11 @@
       "petrol",
       "elect",
       "bother",
-      "queue"
+      "queue",
+      "thanks"
     ],
     "new_words_count": 38,
-    "total_words_learned": 672,
+    "total_words_learned": 725,
     "phrases": [
       "He does not grow his hair very fast.",
       "She does not guess the answer correctly.",
@@ -1266,10 +1320,11 @@
       "furthermore",
       "maths",
       "expectation",
-      "whether"
+      "whether",
+      "welcome"
     ],
     "new_words_count": 37,
-    "total_words_learned": 713,
+    "total_words_learned": 767,
     "phrases": [
       "How many hours do you work in a day?",
       "Does your husband like to drink juice in the morning?",
@@ -1314,9 +1369,11 @@
     "day": 14,
     "week": 2,
     "title": "Review and Practice",
-    "new_words": [],
+    "new_words": [
+      "wow"
+    ],
     "new_words_count": 0,
-    "total_words_learned": 713,
+    "total_words_learned": 768,
     "phrases": [
       "I am always happy to help.",
       "Are you afraid of the dark?",
@@ -1407,10 +1464,11 @@
       "human",
       "fourteen",
       "physics",
-      "teenager"
+      "teenager",
+      "yeah"
     ],
     "new_words_count": 49,
-    "total_words_learned": 763,
+    "total_words_learned": 819,
     "phrases": [
       "Can you help me with the key to the kitchen?",
       "Please listen to me during the lesson.",
@@ -1491,10 +1549,11 @@
       "stupid",
       "multiply",
       "cooker",
-      "anyway"
+      "anyway",
+      "yes"
     ],
     "new_words_count": 33,
-    "total_words_learned": 800,
+    "total_words_learned": 857,
     "phrases": [
       "I gave him the magazine from the mall.",
       "She asked her to meet him at the main market.",
@@ -1569,7 +1628,7 @@
       "lift"
     ],
     "new_words_count": 27,
-    "total_words_learned": 827,
+    "total_words_learned": 884,
     "phrases": [
       "There is a moment to enjoy the morning.",
       "There are many people near my neighborhood.",
@@ -1649,7 +1708,7 @@
       "ice cream"
     ],
     "new_words_count": 33,
-    "total_words_learned": 859,
+    "total_words_learned": 916,
     "phrases": [
       "There is no apple in the basket.",
       "There are no bananas on the table.",
@@ -1741,7 +1800,7 @@
       "expedition"
     ],
     "new_words_count": 43,
-    "total_words_learned": 904,
+    "total_words_learned": 961,
     "phrases": [
       "Is there an orange on the table?",
       "Are there any other people at the park?",
@@ -1843,7 +1902,7 @@
       "impose"
     ],
     "new_words_count": 50,
-    "total_words_learned": 959,
+    "total_words_learned": 1016,
     "phrases": [
       "Take a photo of the pink pig.",
       "Photograph the pretty plant near the pool.",
@@ -1890,7 +1949,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 959,
+    "total_words_learned": 1016,
     "phrases": [
       "I am always happy after the afternoon.",
       "Are the actors at the airport?",
@@ -1971,7 +2030,7 @@
       "jump"
     ],
     "new_words_count": 33,
-    "total_words_learned": 997,
+    "total_words_learned": 1054,
     "phrases": [
       "This purple backpack is mine.",
       "Is this red bicycle yours?",
@@ -2062,7 +2121,7 @@
       "eighty"
     ],
     "new_words_count": 40,
-    "total_words_learned": 1039,
+    "total_words_learned": 1096,
     "phrases": [
       "She said that the room is hers.",
       "His shirt is on the chair by the road.",
@@ -2155,7 +2214,7 @@
       "pull"
     ],
     "new_words_count": 43,
-    "total_words_learned": 1085,
+    "total_words_learned": 1142,
     "phrases": [
       "I like shopping, and my sister likes shopping too.",
       "He is short, but his son is also short.",
@@ -2238,7 +2297,7 @@
       "cottage"
     ],
     "new_words_count": 33,
-    "total_words_learned": 1120,
+    "total_words_learned": 1177,
     "phrases": [
       "I was sorry for my mistake.",
       "The music was a beautiful sound.",
@@ -2311,7 +2370,7 @@
       "impress"
     ],
     "new_words_count": 24,
-    "total_words_learned": 1148,
+    "total_words_learned": 1205,
     "phrases": [
       "I was not at the supermarket last Sunday.",
       "She was not sure about the swimming team.",
@@ -2396,7 +2455,7 @@
       "ever"
     ],
     "new_words_count": 32,
-    "total_words_learned": 1184,
+    "total_words_learned": 1241,
     "phrases": [
       "Were they thirsty after the third activity?",
       "Was this ticket for the train or the bus?",
@@ -2443,7 +2502,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 1184,
+    "total_words_learned": 1241,
     "phrases": [
       "I am able to answer the question.",
       "Are you afraid of the dark?",
@@ -2528,7 +2587,7 @@
       "typically"
     ],
     "new_words_count": 39,
-    "total_words_learned": 1225,
+    "total_words_learned": 1282,
     "phrases": [
       "I tried to use my umbrella during the trip.",
       "We visited my uncle on Tuesday and talked a lot.",
@@ -2620,7 +2679,7 @@
       "rugby"
     ],
     "new_words_count": 42,
-    "total_words_learned": 1269,
+    "total_words_learned": 1326,
     "phrases": [
       "We woke early on Wednesday to enjoy the warm weather.",
       "She wore a white dress to the weekend party.",
@@ -2688,7 +2747,7 @@
       "flash"
     ],
     "new_words_count": 24,
-    "total_words_learned": 1297,
+    "total_words_learned": 1354,
     "phrases": [
       "You did not work in the yard yesterday.",
       "The young woman did not write a word.",
@@ -2784,7 +2843,7 @@
       "initial"
     ],
     "new_words_count": 48,
-    "total_words_learned": 1345,
+    "total_words_learned": 1402,
     "phrases": [
       "Did the airline advertise the new app already?",
       "Did anybody argue against the advertisement yesterday?",
@@ -2884,7 +2943,7 @@
       "railway"
     ],
     "new_words_count": 53,
-    "total_words_learned": 1398,
+    "total_words_learned": 1455,
     "phrases": [
       "Please arrange the books in an attractive background.",
       "The assistant behaved badly during the meeting.",
@@ -2983,7 +3042,7 @@
       "honour"
     ],
     "new_words_count": 53,
-    "total_words_learned": 1449,
+    "total_words_learned": 1506,
     "phrases": [
       "He did a good job to catch the ball during the game.",
       "She feels well after the accident and is careful with her actions.",
@@ -3027,7 +3086,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 1449,
+    "total_words_learned": 1506,
     "phrases": [
       "I am able to act in the play.",
       "She is always active in activities.",
@@ -3112,7 +3171,7 @@
       "parliament"
     ],
     "new_words_count": 38,
-    "total_words_learned": 1490,
+    "total_words_learned": 1547,
     "phrases": [
       "I will be able to celebrate your success this century.",
       "She will be a famous celebrity in the future.",
@@ -3188,7 +3247,7 @@
       "produce"
     ],
     "new_words_count": 37,
-    "total_words_learned": 1526,
+    "total_words_learned": 1583,
     "phrases": [
       "I will not complain about the condition of the room tomorrow.",
       "She will not continue to compete in the competition next week.",
@@ -3279,7 +3338,7 @@
       "grab"
     ],
     "new_words_count": 53,
-    "total_words_learned": 1577,
+    "total_words_learned": 1634,
     "phrases": [
       "Will the crowd be crowded at the concert tomorrow?",
       "Will you cry if the movie has a sad ending?",
@@ -3386,7 +3445,7 @@
       "biscuit"
     ],
     "new_words_count": 60,
-    "total_words_learned": 1637,
+    "total_words_learned": 1694,
     "phrases": [
       "I'm going downtown to download an important document.",
       "She's driving to work because the elevator isn't working.",
@@ -3488,7 +3547,7 @@
       "gather"
     ],
     "new_words_count": 52,
-    "total_words_learned": 1692,
+    "total_words_learned": 1749,
     "phrases": [
       "I can't enter the factory without proper equipment.",
       "She isn't an expert engineer but has good energy.",
@@ -3572,7 +3631,7 @@
       "used to"
     ],
     "new_words_count": 35,
-    "total_words_learned": 1728,
+    "total_words_learned": 1785,
     "phrases": [
       "Did you fail the test? Yes, I did.",
       "Is it fair to wait in line? Yes, it is.",
@@ -3614,7 +3673,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 1728,
+    "total_words_learned": 1785,
     "phrases": [
       "I am able to answer the question.",
       "She acts in the afternoon.",
@@ -3702,7 +3761,7 @@
       "labour"
     ],
     "new_words_count": 41,
-    "total_words_learned": 1772,
+    "total_words_learned": 1829,
     "phrases": [
       "I gave the frog a gift after the adventure.",
       "She showed the guest the gallery with the new furniture.",
@@ -3797,7 +3856,7 @@
       "second"
     ],
     "new_words_count": 43,
-    "total_words_learned": 1819,
+    "total_words_learned": 1876,
     "phrases": [
       "I want to be a hero to help others.",
       "She decided to tell the story about hers to inspire people.",
@@ -3886,7 +3945,7 @@
       "mile"
     ],
     "new_words_count": 48,
-    "total_words_learned": 1863,
+    "total_words_learned": 1920,
     "phrases": [
       "The intelligent instructor always explains the instructions clearly.",
       "Please invite the lady to the international jazz concert.",
@@ -3987,7 +4046,7 @@
       "afterwards"
     ],
     "new_words_count": 50,
-    "total_words_learned": 1915,
+    "total_words_learned": 1972,
     "phrases": [
       "You are supposed to lock your laptop when you leave the room.",
       "The leader is supposed to manage the team in a professional manner.",
@@ -4084,7 +4143,7 @@
       "worst"
     ],
     "new_words_count": 54,
-    "total_words_learned": 1963,
+    "total_words_learned": 2020,
     "phrases": [
       "The mayor who leads the national movement is a musician.",
       "The medicine which is necessary for the medical treatment is missing.",
@@ -4178,7 +4237,7 @@
       "description"
     ],
     "new_words_count": 46,
-    "total_words_learned": 2010,
+    "total_words_learned": 2067,
     "phrases": [
       "Who is the owner of the noisy network?",
       "Who feels nervous about the opportunity overseas?",
@@ -4225,7 +4284,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 2010,
+    "total_words_learned": 2067,
     "phrases": [
       "I am able to act in the play.",
       "She accepts the advice from the teacher.",
@@ -4329,7 +4388,7 @@
       "fee"
     ],
     "new_words_count": 61,
-    "total_words_learned": 2070,
+    "total_words_learned": 2127,
     "phrases": [
       "The passenger was more patient than the pilot during the delay.",
       "This pattern is clearer than the previous one on the platform.",
@@ -4423,7 +4482,7 @@
       "surround"
     ],
     "new_words_count": 46,
-    "total_words_learned": 2117,
+    "total_words_learned": 2174,
     "phrases": [
       "I can predict myself making progress if I push myself quietly.",
       "The president promised himself to protect the public.",
@@ -4515,7 +4574,7 @@
       "deserve"
     ],
     "new_words_count": 44,
-    "total_words_learned": 2162,
+    "total_words_learned": 2219,
     "phrases": [
       "Can anyone help me remove the old roof from my house?",
       "Someone should recycle the bottles near the refrigerator.",
@@ -4596,7 +4655,7 @@
       "necessarily"
     ],
     "new_words_count": 30,
-    "total_words_learned": 2196,
+    "total_words_learned": 2253,
     "phrases": [
       "Have you already checked the route for your trip?",
       "I haven't received my salary yet this season.",
@@ -4704,7 +4763,7 @@
       "firstly"
     ],
     "new_words_count": 64,
-    "total_words_learned": 2256,
+    "total_words_learned": 2313,
     "phrases": [
       "This is the simplest shape to draw on the sheet.",
       "She shouted the loudest on the ship during the storm.",
@@ -4790,7 +4849,7 @@
       "stick"
     ],
     "new_words_count": 44,
-    "total_words_learned": 2297,
+    "total_words_learned": 2354,
     "phrases": [
       "How many socks do you have in your drawer?",
       "There is much soft fabric in this shirt.",
@@ -4836,7 +4895,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 2297,
+    "total_words_learned": 2354,
     "phrases": [
       "I am able to act in the play.",
       "She always adds a new action.",
@@ -4916,7 +4975,7 @@
       "murder"
     ],
     "new_words_count": 34,
-    "total_words_learned": 2333,
+    "total_words_learned": 2390,
     "phrases": [
       "I used to succeed in tasks more easily when I was younger.",
       "She used to be successful at throwing thick tablets during games.",
@@ -5004,7 +5063,7 @@
       "employ"
     ],
     "new_words_count": 43,
-    "total_words_learned": 2374,
+    "total_words_learned": 2431,
     "phrases": [
       "Can you tie your towel to the tower during the tour?",
       "Could you give me a tip about tourism in this area?",
@@ -5092,7 +5151,7 @@
       "blame"
     ],
     "new_words_count": 40,
-    "total_words_learned": 2414,
+    "total_words_learned": 2471,
     "phrases": [
       "You should visit the valley to enjoy the wide view.",
       "We must clean the washing machine after every use.",
@@ -5179,7 +5238,7 @@
       "increasingly"
     ],
     "new_words_count": 41,
-    "total_words_learned": 2453,
+    "total_words_learned": 2510,
     "phrases": [
       "I am absolutely admiring the advanced academic achievements of the students.",
       "She is announcing an important agreement ahead of the administration meeting.",
@@ -5260,7 +5319,7 @@
       "sadly"
     ],
     "new_words_count": 34,
-    "total_words_learned": 2487,
+    "total_words_learned": 2544,
     "phrases": [
       "I am not attaching the application right now.",
       "She is not baking a cake this afternoon.",
@@ -5349,7 +5408,7 @@
       "urge"
     ],
     "new_words_count": 41,
-    "total_words_learned": 2528,
+    "total_words_learned": 2585,
     "phrases": [
       "Are you breathing calmly during the ceremony?",
       "Is the brave captain leading the campaign actively?",
@@ -5396,7 +5455,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 2528,
+    "total_words_learned": 2585,
     "phrases": [
       "I am able to achieve my goals.",
       "She acts in many activities.",
@@ -5479,7 +5538,7 @@
       "minute"
     ],
     "new_words_count": 41,
-    "total_words_learned": 2567,
+    "total_words_learned": 2624,
     "phrases": [
       "Would you like to combine the colored cloth for the commercial collection?",
       "Will the clever client confirm the claim about the chemical reaction?",
@@ -5569,7 +5628,7 @@
       "analyse"
     ],
     "new_words_count": 44,
-    "total_words_learned": 2610,
+    "total_words_learned": 2667,
     "phrases": [
       "I would rather consume corn than cotton products.",
       "She would rather visit the countryside despite the continuous rain.",
@@ -5657,7 +5716,7 @@
       "rubbish"
     ],
     "new_words_count": 39,
-    "total_words_learned": 2650,
+    "total_words_learned": 2707,
     "phrases": [
       "You are determined to achieve your goals, aren't you?",
       "The development of the economy is important, isn't it?",
@@ -5758,7 +5817,7 @@
       "presence"
     ],
     "new_words_count": 54,
-    "total_words_learned": 2704,
+    "total_words_learned": 2761,
     "phrases": [
       "The educational exhibition is located at the entrance of the museum.",
       "She made an effort to act effectively during the emergency.",
@@ -5847,7 +5906,7 @@
       "jewellery"
     ],
     "new_words_count": 42,
-    "total_words_learned": 2746,
+    "total_words_learned": 2803,
     "phrases": [
       "It takes expected effort to achieve financial fitness.",
       "It takes experienced workers to handle a flood of files.",
@@ -5934,7 +5993,7 @@
       "except"
     ],
     "new_words_count": 40,
-    "total_words_learned": 2786,
+    "total_words_learned": 2843,
     "phrases": [
       "I have been frightened of ghosts for many years.",
       "She has worked in the garage since last summer.",
@@ -5980,7 +6039,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 2786,
+    "total_words_learned": 2843,
     "phrases": [
       "I am able to act in the play.",
       "She accepts the advice about acting.",
@@ -6078,7 +6137,7 @@
       "centre"
     ],
     "new_words_count": 56,
-    "total_words_learned": 2840,
+    "total_words_learned": 2897,
     "phrases": [
       "He always hurries when he hears a helicopter flying heavily above.",
       "She sometimes ignores the importance of historical events in her studies.",
@@ -6166,7 +6225,7 @@
       "relative"
     ],
     "new_words_count": 39,
-    "total_words_learned": 2881,
+    "total_words_learned": 2938,
     "phrases": [
       "I am still indoors because of the bad weather.",
       "She still intends to invest in her education.",
@@ -6252,7 +6311,7 @@
       "build"
     ],
     "new_words_count": 38,
-    "total_words_learned": 2919,
+    "total_words_learned": 2976,
     "phrases": [
       "Either the length or the location of the room affects the mood.",
       "Neither the luxury nor the management of the hotel impressed me.",
@@ -6323,7 +6382,7 @@
       "detect"
     ],
     "new_words_count": 29,
-    "total_words_learned": 2951,
+    "total_words_learned": 3008,
     "phrases": [
       "I was organizing a narrative for the nation event.",
       "She was naturally neat while sewing with a needle.",
@@ -6408,7 +6467,7 @@
       "entirely"
     ],
     "new_words_count": 34,
-    "total_words_learned": 2987,
+    "total_words_learned": 3044,
     "phrases": [
       "I was not pouring the poisonous liquid into the pot.",
       "She was not planning her photography performance yesterday.",
@@ -6498,7 +6557,7 @@
       "contribute"
     ],
     "new_words_count": 45,
-    "total_words_learned": 3029,
+    "total_words_learned": 3086,
     "phrases": [
       "Were you praying during the powerful presentation yesterday?",
       "Was the priest preparing a prayer for the primary school event?",
@@ -6544,7 +6603,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 3029,
+    "total_words_learned": 3086,
     "phrases": [
       "I am able to achieve my goals.",
       "She is acting in the school play.",
@@ -6621,7 +6680,7 @@
       "otherwise"
     ],
     "new_words_count": 33,
-    "total_words_learned": 3062,
+    "total_words_learned": 3119,
     "phrases": [
       "She could have qualified for the race if she had trained regularly.",
       "He might have been punished for his actions, but the punishment was rare.",
@@ -6710,7 +6769,7 @@
       "inform"
     ],
     "new_words_count": 41,
-    "total_words_learned": 3104,
+    "total_words_learned": 3161,
     "phrases": [
       "I must have reminded the sailor about the safety rules before the trip.",
       "She must have rented a remote cabin near the sand for her vacation.",
@@ -6794,7 +6853,7 @@
       "possibly"
     ],
     "new_words_count": 37,
-    "total_words_learned": 3142,
+    "total_words_learned": 3199,
     "phrases": [
       "Didn't you find the setting sensible for the event?",
       "Isn't she seriously worried about spending too much money?",
@@ -6880,7 +6939,7 @@
       "likely"
     ],
     "new_words_count": 45,
-    "total_words_learned": 3181,
+    "total_words_learned": 3238,
     "phrases": [
       "The spicy food is served at the stadium every day.",
       "The spirit of teamwork is strongly encouraged by the staff.",
@@ -6969,7 +7028,7 @@
       "mouth"
     ],
     "new_words_count": 49,
-    "total_words_learned": 3223,
+    "total_words_learned": 3280,
     "phrases": [
       "The tape is not played by the trainer.",
       "Taxes are not paid by talented actors.",
@@ -7063,7 +7122,7 @@
       "decide"
     ],
     "new_words_count": 43,
-    "total_words_learned": 3268,
+    "total_words_learned": 3325,
     "phrases": [
       "Is the truth usually told upon request?",
       "Are warnings given before using a weapon?",
@@ -7109,7 +7168,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 3268,
+    "total_words_learned": 3325,
     "phrases": [
       "I am able to accept advice.",
       "She acted according to the plan.",
@@ -7192,7 +7251,7 @@
       "eight"
     ],
     "new_words_count": 46,
-    "total_words_learned": 3307,
+    "total_words_learned": 3364,
     "phrases": [
       "The wool was weighed carefully before being shipped abroad.",
       "The western wing was adopted as the new office location.",
@@ -7276,7 +7335,7 @@
       "accuse"
     ],
     "new_words_count": 39,
-    "total_words_learned": 3343,
+    "total_words_learned": 3400,
     "phrases": [
       "The aid was not given on time.",
       "The aircraft was not damaged during the storm.",
@@ -7367,7 +7426,7 @@
       "bite"
     ],
     "new_words_count": 42,
-    "total_words_learned": 3386,
+    "total_words_learned": 3443,
     "phrases": [
       "Was the barrier removed after the accident?",
       "Was the plan basically changed by the chairman?",
@@ -7460,7 +7519,7 @@
       "hurry"
     ],
     "new_words_count": 52,
-    "total_words_learned": 3431,
+    "total_words_learned": 3488,
     "phrases": [
       "The classic books will be closely examined by the committee.",
       "A combination of civil and academic efforts will be conducted tomorrow.",
@@ -7542,7 +7601,7 @@
       "wish"
     ],
     "new_words_count": 32,
-    "total_words_learned": 3465,
+    "total_words_learned": 3522,
     "phrases": [
       "The contract will not be signed by the corporate council tomorrow.",
       "Your contribution will not be accepted by the county council next week.",
@@ -7609,7 +7668,7 @@
       "equally"
     ],
     "new_words_count": 28,
-    "total_words_learned": 3492,
+    "total_words_learned": 3549,
     "phrases": [
       "Will the delivery be delayed deliberately due to the downward demand?",
       "Will the defense be deeply affected by the defeat tomorrow?",
@@ -7648,7 +7707,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 3492,
+    "total_words_learned": 3549,
     "phrases": [
       "I am able to accept the invitation.",
       "She achieved her goal accurately and actively.",
@@ -7729,7 +7788,7 @@
       "advance"
     ],
     "new_words_count": 41,
-    "total_words_learned": 3529,
+    "total_words_learned": 3586,
     "phrases": [
       "I will be drafting the entire report tomorrow afternoon.",
       "She will be editing the new edition of the magazine next week.",
@@ -7818,7 +7877,7 @@
       "suggestion"
     ],
     "new_words_count": 46,
-    "total_words_learned": 3571,
+    "total_words_learned": 3628,
     "phrases": [
       "I will not be exhibiting my artwork at the gallery tomorrow.",
       "She will not be exposing the external parts of the device during the presentation.",
@@ -7902,7 +7961,7 @@
       "arise"
     ],
     "new_words_count": 34,
-    "total_words_learned": 3606,
+    "total_words_learned": 3663,
     "phrases": [
       "Will you be handling the household goods tomorrow afternoon?",
       "Will the governor be granting funds for the new housing project next month?",
@@ -8005,7 +8064,7 @@
       "desperate"
     ],
     "new_words_count": 61,
-    "total_words_learned": 3663,
+    "total_words_learned": 3720,
     "phrases": [
       "Illustrating ideas helps in understanding complex topics.",
       "Creating an illustration improves the quality of a presentation.",
@@ -8095,7 +8154,7 @@
       "possession"
     ],
     "new_words_count": 56,
-    "total_words_learned": 3709,
+    "total_words_learned": 3766,
     "phrases": [
       "She avoids interrupting others during meetings.",
       "They are against abandoning the ongoing investigation.",
@@ -8186,7 +8245,7 @@
       "tend"
     ],
     "new_words_count": 44,
-    "total_words_learned": 3752,
+    "total_words_learned": 3809,
     "phrases": [
       "Are you considering modifying the measurement before starting?",
       "Is observing the motor's function necessary for the mission?",
@@ -8230,7 +8289,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 3752,
+    "total_words_learned": 3809,
     "phrases": [
       "I am able to accept the invitation.",
       "She acted according to the plan.",
@@ -8314,7 +8373,7 @@
       "freedom"
     ],
     "new_words_count": 42,
-    "total_words_learned": 3792,
+    "total_words_learned": 3849,
     "phrases": [
       "I want to operate the new organ at the opening ceremony.",
       "She plans to oppose the offensive behavior to avoid offense.",
@@ -8404,7 +8463,7 @@
       "according to"
     ],
     "new_words_count": 40,
-    "total_words_learned": 3833,
+    "total_words_learned": 3890,
     "phrases": [
       "It is not reasonable to abandon preparation before the procedure.",
       "The psychologist advised not to pose questions without proof.",
@@ -8487,7 +8546,7 @@
       "hesitate"
     ],
     "new_words_count": 32,
-    "total_words_learned": 3869,
+    "total_words_learned": 3926,
     "phrases": [
       "Do you want to recover your lost files?",
       "Did they plan to discuss the reduction of costs?",
@@ -8569,7 +8628,7 @@
       "capable"
     ],
     "new_words_count": 43,
-    "total_words_learned": 3908,
+    "total_words_learned": 3965,
     "phrases": [
       "I enjoy saving money to satisfy my future needs.",
       "She decided to select a satellite to secure better internet access.",
@@ -8653,7 +8712,7 @@
       "lucky"
     ],
     "new_words_count": 37,
-    "total_words_learned": 3944,
+    "total_words_learned": 4001,
     "phrases": [
       "Do you have any silence during the solar eclipse?",
       "I need some silk for a spiritual ceremony.",
@@ -8743,7 +8802,7 @@
       "metre"
     ],
     "new_words_count": 45,
-    "total_words_learned": 3986,
+    "total_words_learned": 4043,
     "phrases": [
       "The police decided to sweep up the surrounding area to find any clues.",
       "She swore off junk food to improve her health during the therapy sessions.",
@@ -8822,7 +8881,7 @@
       "row"
     ],
     "new_words_count": 40,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "Wrap up the meeting at the urban venue before the volume gets too loud.",
       "She urged him to give up the bad habit wherever he goes.",
@@ -8868,7 +8927,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the offer.",
       "She acted according to the plan.",
@@ -8911,7 +8970,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the invitation.",
       "She achieved her goal accurately.",
@@ -8954,7 +9013,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the challenge.",
       "She acted according to the plan.",
@@ -8997,7 +9056,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to speak English.",
       "She accepted the invitation.",
@@ -9040,7 +9099,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the challenge.",
       "She acted according to the plan.",
@@ -9083,7 +9142,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the invitation.",
       "She acted according to the plan.",
@@ -9126,7 +9185,7 @@
     "title": "Review and Practice",
     "new_words": [],
     "new_words_count": 0,
-    "total_words_learned": 4025,
+    "total_words_learned": 4082,
     "phrases": [
       "I am able to accept the invitation.",
       "She acted according to the rules.",
