@@ -25,7 +25,7 @@ export default function Landing() {
             <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 rounded-full px-6 py-3 mb-4">
               <Shield className="w-5 h-5 text-primary" />
               <span className="text-sm font-semibold text-primary">
-                100% Oxford 3000 Certified
+                100% Oxford 3000 Inspired
               </span>
               <Award className="w-5 h-5 text-primary" />
             </div>
@@ -94,11 +94,12 @@ export default function Landing() {
               <Award className="w-10 h-10 text-primary" />
             </div>
             <h2 className="text-2xl lg:text-3xl font-bold text-foreground">
-              Verificado Contra o Oxford 3000 Oficial
+              Baseado no Oxford 3000 Oficial
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Cada palavra em nosso currículo foi verificada contra a lista oficial Oxford 3000 da Oxford University Press.
-              Sem palavras de preenchimento, sem adivinhações - apenas o vocabulário mais importante do inglês.
+              Nosso currículo é baseado na lista oficial Oxford 3000 da Oxford University Press.
+              Cada palavra foi cuidadosamente selecionada do vocabulário mais importante do inglês,
+              verificado para garantir alinhamento com os padrões internacionais.
             </p>
             <div className="flex flex-wrap gap-3 justify-center pt-4">
               <Badge variant="secondary" className="text-sm px-4 py-2">

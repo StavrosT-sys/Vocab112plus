@@ -210,3 +210,11 @@
 - [x] Test FAQ accordion functionality
 - [x] Test responsive design
 - [x] Save checkpoint with redesigned landing page
+
+
+## Landing Page Language Correction
+- [x] Change "100% Oxford 3000 Certified" to "100% Oxford 3000 Inspired"
+- [x] Update "Verificado Contra o Oxford 3000 Oficial" section language
+- [x] Ensure all claims are truthful and accurate
+- [x] Test updated landing page
+- [ ] Save checkpoint with corrected language
