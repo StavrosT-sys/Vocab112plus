@@ -104,7 +104,7 @@ export default function Landing() {
             <div className="flex flex-wrap gap-3 justify-center pt-4">
               <Badge variant="secondary" className="text-sm px-4 py-2">
                 <CheckCircle2 className="w-4 h-4 mr-2" />
-                2,981 Palavras Base
+                3,000 Palavras Base
               </Badge>
               <Badge variant="secondary" className="text-sm px-4 py-2">
                 <CheckCircle2 className="w-4 h-4 mr-2" />

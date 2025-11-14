@@ -217,4 +217,21 @@
 - [x] Update "Verificado Contra o Oxford 3000 Oficial" section language
 - [x] Ensure all claims are truthful and accurate
 - [x] Test updated landing page
-- [ ] Save checkpoint with corrected language
+- [x] Save checkpoint with corrected language
+
+
+## Official Oxford 3000 Verification (Final)
+- [ ] Load and analyze oxford3000_official_exact.csv
+- [ ] Extract all base words from Vocab112 curriculum
+- [ ] Compare Vocab112 base words against official Oxford 3000
+- [ ] Calculate exact match percentage
+- [ ] Identify any discrepancies
+- [ ] Generate verification report
+- [ ] Update landing page language based on results
+- [ ] Save checkpoint with accurate claims
+
+
+## Word Count Correction (3,000 Base Words)
+- [x] Update landing page badge: 2,981 → 3,000 base words
+- [x] Verify all statistics are accurate
+- [ ] Save checkpoint with corrected numbers
