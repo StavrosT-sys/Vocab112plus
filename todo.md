@@ -196,3 +196,17 @@
 - [ ] Identify Oxford 3000 words missing from Vocab112
 - [ ] Create action plan to fix discrepancies
 - [ ] Generate verification report
+
+
+## Landing Page Redesign (Pre-Parent Feedback)
+- [x] Create backup of current Landing.tsx
+- [x] Design enhanced landing page with Oxford certification badges
+- [x] Add learning journey timeline (16-week progression)
+- [x] Add Oxford 3000 certification section with trust badges
+- [x] Add social proof section with testimonials
+- [x] Add comprehensive FAQ section (7 questions)
+- [x] Improve visual hierarchy and design
+- [x] Test all sections render correctly
+- [x] Test FAQ accordion functionality
+- [x] Test responsive design
+- [x] Save checkpoint with redesigned landing page
